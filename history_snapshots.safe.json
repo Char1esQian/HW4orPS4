@@ -1,7 +1,7 @@
 {
   "schema": "hw4finder.filter_snapshots.v1",
-  "exported_at": "2026-12-08T21:56:39.642005",
-  "count": 302,
+  "exported_at": "2026-12-12T03:22:07.123247",
+  "count": 304,
   "snapshots": [
     {
       "snapshot_date": "2026-02-26",
@@ -27,7 +27,7 @@
       "model_3_price_q1": 32940,
       "model_3_price_median": 35244,
       "model_3_price_q3": 39867,
-      "created_at": "2026-12-08T21:56:32.487431"
+      "created_at": "2026-12-12T03:22:00.054112"
     },
     {
       "snapshot_date": "2026-02-27",
@@ -53,7 +53,7 @@
       "model_3_price_q1": 33990,
       "model_3_price_median": 36990,
       "model_3_price_q3": 39590,
-      "created_at": "2026-12-08T21:56:32.487439"
+      "created_at": "2026-12-12T03:22:00.054119"
     },
     {
       "snapshot_date": "2026-02-28",
@@ -79,7 +79,7 @@
       "model_3_price_q1": 33990,
       "model_3_price_median": 36990,
       "model_3_price_q3": 39590,
-      "created_at": "2026-12-08T21:56:32.487443"
+      "created_at": "2026-12-12T03:22:00.054124"
     },
     {
       "snapshot_date": "2026-03-03",
@@ -105,7 +105,7 @@
       "model_3_price_q1": 33990,
       "model_3_price_median": 36990,
       "model_3_price_q3": 39590,
-      "created_at": "2026-12-08T21:56:32.487449"
+      "created_at": "2026-12-12T03:22:00.054131"
     },
     {
       "snapshot_date": "2026-03-11",
@@ -131,7 +131,7 @@
       "model_3_price_q1": 33944,
       "model_3_price_median": 36990,
       "model_3_price_q3": 39294,
-      "created_at": "2026-12-08T21:56:32.487452"
+      "created_at": "2026-12-12T03:22:00.054134"
     },
     {
       "snapshot_date": "2026-03-19",
@@ -157,7 +157,7 @@
       "model_3_price_q1": 33921,
       "model_3_price_median": 36744,
       "model_3_price_q3": 39442,
-      "created_at": "2026-12-08T21:56:32.487454"
+      "created_at": "2026-12-12T03:22:00.054136"
     },
     {
       "snapshot_date": "2026-03-24",
@@ -183,7 +183,7 @@
       "model_3_price_q1": 33944,
       "model_3_price_median": 36990,
       "model_3_price_q3": 39790,
-      "created_at": "2026-12-08T21:56:32.487456"
+      "created_at": "2026-12-12T03:22:00.054138"
     },
     {
       "snapshot_date": "2026-03-30",
@@ -209,7 +209,7 @@
       "model_3_price_q1": 33967,
       "model_3_price_median": 36990,
       "model_3_price_q3": 40240,
-      "created_at": "2026-12-08T21:56:32.487461"
+      "created_at": "2026-12-12T03:22:00.054142"
     },
     {
       "snapshot_date": "2026-03-31",
@@ -235,7 +235,7 @@
       "model_3_price_q1": 35998,
       "model_3_price_median": 39590,
       "model_3_price_q3": 41990,
-      "created_at": "2026-12-08T21:56:32.487463"
+      "created_at": "2026-12-12T03:22:00.054145"
     },
     {
       "snapshot_date": "2026-04-01",
@@ -261,7 +261,7 @@
       "model_3_price_q1": 36896,
       "model_3_price_median": 40790,
       "model_3_price_q3": 43197,
-      "created_at": "2026-12-08T21:56:32.487465"
+      "created_at": "2026-12-12T03:22:00.054147"
     },
     {
       "snapshot_date": "2026-04-02",
@@ -287,7 +287,7 @@
       "model_3_price_q1": 38046,
       "model_3_price_median": 40490,
       "model_3_price_q3": 42392,
-      "created_at": "2026-12-08T21:56:32.487467"
+      "created_at": "2026-12-12T03:22:00.054149"
     },
     {
       "snapshot_date": "2026-04-03",
@@ -313,7 +313,7 @@
       "model_3_price_q1": 38729,
       "model_3_price_median": 41590,
       "model_3_price_q3": 43599,
-      "created_at": "2026-12-08T21:56:32.487469"
+      "created_at": "2026-12-12T03:22:00.054151"
     },
     {
       "snapshot_date": "2026-04-04",
@@ -339,7 +339,7 @@
       "model_3_price_q1": 38990,
       "model_3_price_median": 41990,
       "model_3_price_q3": 45590,
-      "created_at": "2026-12-08T21:56:32.487471"
+      "created_at": "2026-12-12T03:22:00.054153"
     },
     {
       "snapshot_date": "2026-04-05",
@@ -365,7 +365,7 @@
       "model_3_price_q1": 39390,
       "model_3_price_median": 41790,
       "model_3_price_q3": 45092,
-      "created_at": "2026-12-08T21:56:32.487473"
+      "created_at": "2026-12-12T03:22:00.054154"
     },
     {
       "snapshot_date": "2026-04-06",
@@ -391,7 +391,7 @@
       "model_3_price_q1": 39390,
       "model_3_price_median": 41790,
       "model_3_price_q3": 45092,
-      "created_at": "2026-12-08T21:56:32.487475"
+      "created_at": "2026-12-12T03:22:00.054157"
     },
     {
       "snapshot_date": "2026-04-07",
@@ -417,7 +417,7 @@
       "model_3_price_q1": 38990,
       "model_3_price_median": 41590,
       "model_3_price_q3": 43599,
-      "created_at": "2026-12-08T21:56:32.487476"
+      "created_at": "2026-12-12T03:22:00.054158"
     },
     {
       "snapshot_date": "2026-04-08",
@@ -443,7 +443,7 @@
       "model_3_price_q1": 38246,
       "model_3_price_median": 41090,
       "model_3_price_q3": 45092,
-      "created_at": "2026-12-08T21:56:32.487478"
+      "created_at": "2026-12-12T03:22:00.054160"
     },
     {
       "snapshot_date": "2026-04-09",
@@ -469,7 +469,7 @@
       "model_3_price_q1": 38321,
       "model_3_price_median": 41092,
       "model_3_price_q3": 44097,
-      "created_at": "2026-12-08T21:56:32.487480"
+      "created_at": "2026-12-12T03:22:00.054161"
     },
     {
       "snapshot_date": "2026-04-10",
@@ -495,7 +495,7 @@
       "model_3_price_q1": 38321,
       "model_3_price_median": 41592,
       "model_3_price_q3": 44097,
-      "created_at": "2026-12-08T21:56:32.487482"
+      "created_at": "2026-12-12T03:22:00.054163"
     },
     {
       "snapshot_date": "2026-04-11",
@@ -521,7 +521,7 @@
       "model_3_price_q1": 38321,
       "model_3_price_median": 40792,
       "model_3_price_q3": 43947,
-      "created_at": "2026-12-08T21:56:32.487483"
+      "created_at": "2026-12-12T03:22:00.054165"
     },
     {
       "snapshot_date": "2026-04-12",
@@ -547,7 +547,7 @@
       "model_3_price_q1": 38429,
       "model_3_price_median": 41590,
       "model_3_price_q3": 43599,
-      "created_at": "2026-12-08T21:56:32.487485"
+      "created_at": "2026-12-12T03:22:00.054167"
     },
     {
       "snapshot_date": "2026-04-13",
@@ -573,7 +573,7 @@
       "model_3_price_q1": 38321,
       "model_3_price_median": 40792,
       "model_3_price_q3": 43947,
-      "created_at": "2026-12-08T21:56:32.487487"
+      "created_at": "2026-12-12T03:22:00.054168"
     },
     {
       "snapshot_date": "2026-04-14",
@@ -599,7 +599,7 @@
       "model_3_price_q1": 38321,
       "model_3_price_median": 40792,
       "model_3_price_q3": 43947,
-      "created_at": "2026-12-08T21:56:32.487488"
+      "created_at": "2026-12-12T03:22:00.054170"
     },
     {
       "snapshot_date": "2026-04-15",
@@ -625,7 +625,7 @@
       "model_3_price_q1": 38850,
       "model_3_price_median": 40790,
       "model_3_price_q3": 42392,
-      "created_at": "2026-12-08T21:56:32.487490"
+      "created_at": "2026-12-12T03:22:00.054172"
     },
     {
       "snapshot_date": "2026-04-16",
@@ -651,7 +651,7 @@
       "model_3_price_q1": 39290,
       "model_3_price_median": 39990,
       "model_3_price_q3": 41792,
-      "created_at": "2026-12-08T21:56:32.487492"
+      "created_at": "2026-12-12T03:22:00.054173"
     },
     {
       "snapshot_date": "2026-04-17",
@@ -677,7 +677,7 @@
       "model_3_price_q1": 39140,
       "model_3_price_median": 39990,
       "model_3_price_q3": 41891,
-      "created_at": "2026-12-08T21:56:32.487494"
+      "created_at": "2026-12-12T03:22:00.054175"
     },
     {
       "snapshot_date": "2026-04-18",
@@ -703,7 +703,7 @@
       "model_3_price_q1": 39290,
       "model_3_price_median": 39990,
       "model_3_price_q3": 43290,
-      "created_at": "2026-12-08T21:56:32.487497"
+      "created_at": "2026-12-12T03:22:00.054177"
     },
     {
       "snapshot_date": "2026-04-19",
@@ -729,7 +729,7 @@
       "model_3_price_q1": 39290,
       "model_3_price_median": 39990,
       "model_3_price_q3": 43092,
-      "created_at": "2026-12-08T21:56:32.487503"
+      "created_at": "2026-12-12T03:22:00.054178"
     },
     {
       "snapshot_date": "2026-04-20",
@@ -755,7 +755,7 @@
       "model_3_price_q1": 39290,
       "model_3_price_median": 39990,
       "model_3_price_q3": 43092,
-      "created_at": "2026-12-08T21:56:32.487508"
+      "created_at": "2026-12-12T03:22:00.054180"
     },
     {
       "snapshot_date": "2026-04-21",
@@ -781,7 +781,7 @@
       "model_3_price_q1": 39290,
       "model_3_price_median": 39990,
       "model_3_price_q3": 43092,
-      "created_at": "2026-12-08T21:56:32.487510"
+      "created_at": "2026-12-12T03:22:00.054182"
     },
     {
       "snapshot_date": "2026-04-22",
@@ -807,7 +807,7 @@
       "model_3_price_q1": 39290,
       "model_3_price_median": 39990,
       "model_3_price_q3": 43092,
-      "created_at": "2026-12-08T21:56:32.487513"
+      "created_at": "2026-12-12T03:22:00.054184"
     },
     {
       "snapshot_date": "2026-04-23",
@@ -833,7 +833,7 @@
       "model_3_price_q1": 39290,
       "model_3_price_median": 39590,
       "model_3_price_q3": 42792,
-      "created_at": "2026-12-08T21:56:32.487515"
+      "created_at": "2026-12-12T03:22:00.054185"
     },
     {
       "snapshot_date": "2026-04-24",
@@ -859,7 +859,7 @@
       "model_3_price_q1": 39290,
       "model_3_price_median": 39590,
       "model_3_price_q3": 42792,
-      "created_at": "2026-12-08T21:56:32.487517"
+      "created_at": "2026-12-12T03:22:00.054187"
     },
     {
       "snapshot_date": "2026-04-25",
@@ -885,7 +885,7 @@
       "model_3_price_q1": 39290,
       "model_3_price_median": 40990,
       "model_3_price_q3": 42984,
-      "created_at": "2026-12-08T21:56:32.487520"
+      "created_at": "2026-12-12T03:22:00.054189"
     },
     {
       "snapshot_date": "2026-04-26",
@@ -911,7 +911,7 @@
       "model_3_price_q1": 38990,
       "model_3_price_median": 40990,
       "model_3_price_q3": 43990,
-      "created_at": "2026-12-08T21:56:32.487522"
+      "created_at": "2026-12-12T03:22:00.054191"
     },
     {
       "snapshot_date": "2026-04-27",
@@ -937,7 +937,7 @@
       "model_3_price_q1": 38990,
       "model_3_price_median": 40990,
       "model_3_price_q3": 42792,
-      "created_at": "2026-12-08T21:56:32.487524"
+      "created_at": "2026-12-12T03:22:00.054193"
     },
     {
       "snapshot_date": "2026-04-28",
@@ -963,7 +963,7 @@
       "model_3_price_q1": 38990,
       "model_3_price_median": 40531,
       "model_3_price_q3": 42192,
-      "created_at": "2026-12-08T21:56:32.487527"
+      "created_at": "2026-12-12T03:22:00.054194"
     },
     {
       "snapshot_date": "2026-04-29",
@@ -989,7 +989,7 @@
       "model_3_price_q1": 38990,
       "model_3_price_median": 40531,
       "model_3_price_q3": 42192,
-      "created_at": "2026-12-08T21:56:32.487529"
+      "created_at": "2026-12-12T03:22:00.054196"
     },
     {
       "snapshot_date": "2026-04-30",
@@ -1015,7 +1015,7 @@
       "model_3_price_q1": 38990,
       "model_3_price_median": 40587,
       "model_3_price_q3": 41977,
-      "created_at": "2026-12-08T21:56:32.487531"
+      "created_at": "2026-12-12T03:22:00.054198"
     },
     {
       "snapshot_date": "2026-05-01",
@@ -1041,7 +1041,7 @@
       "model_3_price_q1": 36664,
       "model_3_price_median": 39831,
       "model_3_price_q3": 41440,
-      "created_at": "2026-12-08T21:56:32.487533"
+      "created_at": "2026-12-12T03:22:00.054199"
     },
     {
       "snapshot_date": "2026-05-02",
@@ -1067,7 +1067,7 @@
       "model_3_price_q1": 36494,
       "model_3_price_median": 40587,
       "model_3_price_q3": 43294,
-      "created_at": "2026-12-08T21:56:32.487535"
+      "created_at": "2026-12-12T03:22:00.054202"
     },
     {
       "snapshot_date": "2026-05-03",
@@ -1093,7 +1093,7 @@
       "model_3_price_q1": 35246,
       "model_3_price_median": 40588,
       "model_3_price_q3": 43442,
-      "created_at": "2026-12-08T21:56:32.487537"
+      "created_at": "2026-12-12T03:22:00.054203"
     },
     {
       "snapshot_date": "2026-05-04",
@@ -1119,7 +1119,7 @@
       "model_3_price_q1": 33998,
       "model_3_price_median": 40587,
       "model_3_price_q3": 43590,
-      "created_at": "2026-12-08T21:56:32.487539"
+      "created_at": "2026-12-12T03:22:00.054205"
     },
     {
       "snapshot_date": "2026-05-05",
@@ -1145,7 +1145,7 @@
       "model_3_price_q1": 38590,
       "model_3_price_median": 40590,
       "model_3_price_q3": 43590,
-      "created_at": "2026-12-08T21:56:32.487542"
+      "created_at": "2026-12-12T03:22:00.054207"
     },
     {
       "snapshot_date": "2026-05-06",
@@ -1171,7 +1171,7 @@
       "model_3_price_q1": 38690,
       "model_3_price_median": 40588,
       "model_3_price_q3": 43442,
-      "created_at": "2026-12-08T21:56:32.487544"
+      "created_at": "2026-12-12T03:22:00.054210"
     },
     {
       "snapshot_date": "2026-05-07",
@@ -1197,7 +1197,7 @@
       "model_3_price_q1": 38690,
       "model_3_price_median": 40588,
       "model_3_price_q3": 42996,
-      "created_at": "2026-12-08T21:56:32.487546"
+      "created_at": "2026-12-12T03:22:00.054212"
     },
     {
       "snapshot_date": "2026-05-08",
@@ -1223,7 +1223,7 @@
       "model_3_price_q1": 38690,
       "model_3_price_median": 40588,
       "model_3_price_q3": 42996,
-      "created_at": "2026-12-08T21:56:32.487548"
+      "created_at": "2026-12-12T03:22:00.054213"
     },
     {
       "snapshot_date": "2026-05-09",
@@ -1249,7 +1249,7 @@
       "model_3_price_q1": 38590,
       "model_3_price_median": 41245,
       "model_3_price_q3": 42998,
-      "created_at": "2026-12-08T21:56:32.487550"
+      "created_at": "2026-12-12T03:22:00.054215"
     },
     {
       "snapshot_date": "2026-05-10",
@@ -1275,7 +1275,7 @@
       "model_3_price_q1": 38936,
       "model_3_price_median": 40918,
       "model_3_price_q3": 42996,
-      "created_at": "2026-12-08T21:56:32.487552"
+      "created_at": "2026-12-12T03:22:00.054217"
     },
     {
       "snapshot_date": "2026-05-11",
@@ -1301,7 +1301,7 @@
       "model_3_price_q1": 35544,
       "model_3_price_median": 41418,
       "model_3_price_q3": 42996,
-      "created_at": "2026-12-08T21:56:32.487554"
+      "created_at": "2026-12-12T03:22:00.054218"
     },
     {
       "snapshot_date": "2026-05-12",
@@ -1327,7 +1327,7 @@
       "model_3_price_q1": 34396,
       "model_3_price_median": 40280,
       "model_3_price_q3": 41942,
-      "created_at": "2026-12-08T21:56:32.487557"
+      "created_at": "2026-12-12T03:22:00.054220"
     },
     {
       "snapshot_date": "2026-05-13",
@@ -1353,7 +1353,7 @@
       "model_3_price_q1": 34396,
       "model_3_price_median": 40608,
       "model_3_price_q3": 42992,
-      "created_at": "2026-12-08T21:56:32.487561"
+      "created_at": "2026-12-12T03:22:00.054222"
     },
     {
       "snapshot_date": "2026-05-14",
@@ -1379,7 +1379,7 @@
       "model_3_price_q1": 34131,
       "model_3_price_median": 39281,
       "model_3_price_q3": 42554,
-      "created_at": "2026-12-08T21:56:32.487563"
+      "created_at": "2026-12-12T03:22:00.054223"
     },
     {
       "snapshot_date": "2026-05-15",
@@ -1405,7 +1405,7 @@
       "model_3_price_q1": 35264,
       "model_3_price_median": 39972,
       "model_3_price_q3": 42118,
-      "created_at": "2026-12-08T21:56:32.487565"
+      "created_at": "2026-12-12T03:22:00.054225"
     },
     {
       "snapshot_date": "2026-05-16",
@@ -1431,7 +1431,7 @@
       "model_3_price_q1": 34896,
       "model_3_price_median": 38986,
       "model_3_price_q3": 42254,
-      "created_at": "2026-12-08T21:56:32.487567"
+      "created_at": "2026-12-12T03:22:00.054226"
     },
     {
       "snapshot_date": "2026-05-17",
@@ -1457,7 +1457,7 @@
       "model_3_price_q1": 35264,
       "model_3_price_median": 39972,
       "model_3_price_q3": 41918,
-      "created_at": "2026-12-08T21:56:32.487570"
+      "created_at": "2026-12-12T03:22:00.054228"
     },
     {
       "snapshot_date": "2026-05-18",
@@ -1483,7 +1483,7 @@
       "model_3_price_q1": 34896,
       "model_3_price_median": 38986,
       "model_3_price_q3": 42254,
-      "created_at": "2026-12-08T21:56:32.487573"
+      "created_at": "2026-12-12T03:22:00.054231"
     },
     {
       "snapshot_date": "2026-05-19",
@@ -1509,7 +1509,7 @@
       "model_3_price_q1": 34896,
       "model_3_price_median": 38986,
       "model_3_price_q3": 42254,
-      "created_at": "2026-12-08T21:56:32.487575"
+      "created_at": "2026-12-12T03:22:00.054232"
     },
     {
       "snapshot_date": "2026-05-20",
@@ -1535,7 +1535,7 @@
       "model_3_price_q1": 35498,
       "model_3_price_median": 39728,
       "model_3_price_q3": 41581,
-      "created_at": "2026-12-08T21:56:32.487577"
+      "created_at": "2026-12-12T03:22:00.054234"
     },
     {
       "snapshot_date": "2026-05-21",
@@ -1561,7 +1561,7 @@
       "model_3_price_q1": 34998,
       "model_3_price_median": 39467,
       "model_3_price_q3": 41918,
-      "created_at": "2026-12-08T21:56:32.487579"
+      "created_at": "2026-12-12T03:22:00.054236"
     },
     {
       "snapshot_date": "2026-05-22",
@@ -1587,7 +1587,7 @@
       "model_3_price_q1": 34998,
       "model_3_price_median": 38967,
       "model_3_price_q3": 41918,
-      "created_at": "2026-12-08T21:56:32.487583"
+      "created_at": "2026-12-12T03:22:00.054238"
     },
     {
       "snapshot_date": "2026-05-23",
@@ -1613,7 +1613,7 @@
       "model_3_price_q1": 36374,
       "model_3_price_median": 39478,
       "model_3_price_q3": 41804,
-      "created_at": "2026-12-08T21:56:32.487585"
+      "created_at": "2026-12-12T03:22:00.054239"
     },
     {
       "snapshot_date": "2026-05-24",
@@ -1639,7 +1639,7 @@
       "model_3_price_q1": 36749,
       "model_3_price_median": 38967,
       "model_3_price_q3": 41618,
-      "created_at": "2026-12-08T21:56:32.487587"
+      "created_at": "2026-12-12T03:22:00.054241"
     },
     {
       "snapshot_date": "2026-05-25",
@@ -1665,7 +1665,7 @@
       "model_3_price_q1": 36374,
       "model_3_price_median": 40618,
       "model_3_price_q3": 41987,
-      "created_at": "2026-12-08T21:56:32.487589"
+      "created_at": "2026-12-12T03:22:00.054243"
     },
     {
       "snapshot_date": "2026-05-27",
@@ -1691,7 +1691,7 @@
       "model_3_price_q1": 36749,
       "model_3_price_median": 39482,
       "model_3_price_q3": 41618,
-      "created_at": "2026-12-08T21:56:32.487591"
+      "created_at": "2026-12-12T03:22:00.054245"
     },
     {
       "snapshot_date": "2026-05-28",
@@ -1717,7 +1717,7 @@
       "model_3_price_q1": 36749,
       "model_3_price_median": 39482,
       "model_3_price_q3": 41618,
-      "created_at": "2026-12-08T21:56:32.487593"
+      "created_at": "2026-12-12T03:22:00.054246"
     },
     {
       "snapshot_date": "2026-05-29",
@@ -1743,7 +1743,7 @@
       "model_3_price_q1": 37748,
       "model_3_price_median": 39536,
       "model_3_price_q3": 41987,
-      "created_at": "2026-12-08T21:56:32.487594"
+      "created_at": "2026-12-12T03:22:00.054248"
     },
     {
       "snapshot_date": "2026-05-30",
@@ -1769,7 +1769,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 38490,
       "model_3_price_q3": 39998,
-      "created_at": "2026-12-08T21:56:32.487596"
+      "created_at": "2026-12-12T03:22:00.054250"
     },
     {
       "snapshot_date": "2026-05-31",
@@ -1795,7 +1795,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 38490,
       "model_3_price_q3": 39998,
-      "created_at": "2026-12-08T21:56:32.487598"
+      "created_at": "2026-12-12T03:22:00.054252"
     },
     {
       "snapshot_date": "2026-06-01",
@@ -1821,7 +1821,7 @@
       "model_3_price_q1": 37742,
       "model_3_price_median": 38986,
       "model_3_price_q3": 43742,
-      "created_at": "2026-12-08T21:56:32.487600"
+      "created_at": "2026-12-12T03:22:00.054253"
     },
     {
       "snapshot_date": "2026-06-02",
@@ -1847,7 +1847,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 38490,
       "model_3_price_q3": 39998,
-      "created_at": "2026-12-08T21:56:32.487601"
+      "created_at": "2026-12-12T03:22:00.054255"
     },
     {
       "snapshot_date": "2026-06-03",
@@ -1873,7 +1873,7 @@
       "model_3_price_q1": 36625,
       "model_3_price_median": 38478,
       "model_3_price_q3": 41009,
-      "created_at": "2026-12-08T21:56:32.487603"
+      "created_at": "2026-12-12T03:22:00.054257"
     },
     {
       "snapshot_date": "2026-06-04",
@@ -1899,7 +1899,7 @@
       "model_3_price_q1": 35750,
       "model_3_price_median": 38490,
       "model_3_price_q3": 40730,
-      "created_at": "2026-12-08T21:56:32.487605"
+      "created_at": "2026-12-12T03:22:00.054258"
     },
     {
       "snapshot_date": "2026-06-05",
@@ -1925,7 +1925,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 37999,
       "model_3_price_q3": 39482,
-      "created_at": "2026-12-08T21:56:32.487606"
+      "created_at": "2026-12-12T03:22:00.054260"
     },
     {
       "snapshot_date": "2026-06-06",
@@ -1951,7 +1951,7 @@
       "model_3_price_q1": 36175,
       "model_3_price_median": 37734,
       "model_3_price_q3": 38738,
-      "created_at": "2026-12-08T21:56:32.487608"
+      "created_at": "2026-12-12T03:22:00.054262"
     },
     {
       "snapshot_date": "2026-06-07",
@@ -1977,7 +1977,7 @@
       "model_3_price_q1": 37200,
       "model_3_price_median": 37967,
       "model_3_price_q3": 38986,
-      "created_at": "2026-12-08T21:56:32.487610"
+      "created_at": "2026-12-12T03:22:00.054264"
     },
     {
       "snapshot_date": "2026-06-08",
@@ -2003,7 +2003,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 37967,
       "model_3_price_q3": 38490,
-      "created_at": "2026-12-08T21:56:32.487611"
+      "created_at": "2026-12-12T03:22:00.054265"
     },
     {
       "snapshot_date": "2026-06-09",
@@ -2029,7 +2029,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 37967,
       "model_3_price_q3": 38490,
-      "created_at": "2026-12-08T21:56:32.487613"
+      "created_at": "2026-12-12T03:22:00.054267"
     },
     {
       "snapshot_date": "2026-06-10",
@@ -2055,7 +2055,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 37890,
       "model_3_price_q3": 37967,
-      "created_at": "2026-12-08T21:56:32.487615"
+      "created_at": "2026-12-12T03:22:00.054268"
     },
     {
       "snapshot_date": "2026-06-11",
@@ -2081,7 +2081,7 @@
       "model_3_price_q1": 37598,
       "model_3_price_median": 37928,
       "model_3_price_q3": 38353,
-      "created_at": "2026-12-08T21:56:32.487617"
+      "created_at": "2026-12-12T03:22:00.054270"
     },
     {
       "snapshot_date": "2026-06-12",
@@ -2107,7 +2107,7 @@
       "model_3_price_q1": 37598,
       "model_3_price_median": 38186,
       "model_3_price_q3": 39619,
-      "created_at": "2026-12-08T21:56:32.487619"
+      "created_at": "2026-12-12T03:22:00.054272"
     },
     {
       "snapshot_date": "2026-06-13",
@@ -2133,7 +2133,7 @@
       "model_3_price_q1": 37598,
       "model_3_price_median": 37928,
       "model_3_price_q3": 38353,
-      "created_at": "2026-12-08T21:56:32.487620"
+      "created_at": "2026-12-12T03:22:00.054273"
     },
     {
       "snapshot_date": "2026-06-14",
@@ -2159,7 +2159,7 @@
       "model_3_price_q1": 37486,
       "model_3_price_median": 37695,
       "model_3_price_q3": 37948,
-      "created_at": "2026-12-08T21:56:32.487622"
+      "created_at": "2026-12-12T03:22:00.054275"
     },
     {
       "snapshot_date": "2026-06-15",
@@ -2185,7 +2185,7 @@
       "model_3_price_q1": 37475,
       "model_3_price_median": 37695,
       "model_3_price_q3": 39471,
-      "created_at": "2026-12-08T21:56:32.487623"
+      "created_at": "2026-12-12T03:22:00.054277"
     },
     {
       "snapshot_date": "2026-06-16",
@@ -2211,7 +2211,7 @@
       "model_3_price_q1": 37475,
       "model_3_price_median": 37695,
       "model_3_price_q3": 39471,
-      "created_at": "2026-12-08T21:56:32.487625"
+      "created_at": "2026-12-12T03:22:00.054278"
     },
     {
       "snapshot_date": "2026-06-17",
@@ -2237,7 +2237,7 @@
       "model_3_price_q1": 37475,
       "model_3_price_median": 37695,
       "model_3_price_q3": 39471,
-      "created_at": "2026-12-08T21:56:32.487627"
+      "created_at": "2026-12-12T03:22:00.054280"
     },
     {
       "snapshot_date": "2026-06-18",
@@ -2263,7 +2263,7 @@
       "model_3_price_q1": 35467,
       "model_3_price_median": 37500,
       "model_3_price_q3": 37944,
-      "created_at": "2026-12-08T21:56:32.487628"
+      "created_at": "2026-12-12T03:22:00.054283"
     },
     {
       "snapshot_date": "2026-06-19",
@@ -2289,7 +2289,7 @@
       "model_3_price_q1": 36600,
       "model_3_price_median": 37944,
       "model_3_price_q3": 40493,
-      "created_at": "2026-12-08T21:56:32.487630"
+      "created_at": "2026-12-12T03:22:00.054285"
     },
     {
       "snapshot_date": "2026-06-20",
@@ -2315,7 +2315,7 @@
       "model_3_price_q1": 37000,
       "model_3_price_median": 37998,
       "model_3_price_q3": 41977,
-      "created_at": "2026-12-08T21:56:32.487632"
+      "created_at": "2026-12-12T03:22:00.054286"
     },
     {
       "snapshot_date": "2026-06-21",
@@ -2341,7 +2341,7 @@
       "model_3_price_q1": 37000,
       "model_3_price_median": 37998,
       "model_3_price_q3": 41977,
-      "created_at": "2026-12-08T21:56:32.487633"
+      "created_at": "2026-12-12T03:22:00.054288"
     },
     {
       "snapshot_date": "2026-06-22",
@@ -2367,7 +2367,7 @@
       "model_3_price_q1": 37467,
       "model_3_price_median": 38590,
       "model_3_price_q3": 39998,
-      "created_at": "2026-12-08T21:56:32.487635"
+      "created_at": "2026-12-12T03:22:00.054290"
     },
     {
       "snapshot_date": "2026-06-23",
@@ -2393,7 +2393,7 @@
       "model_3_price_q1": 36844,
       "model_3_price_median": 38240,
       "model_3_price_q3": 39242,
-      "created_at": "2026-12-08T21:56:32.487636"
+      "created_at": "2026-12-12T03:22:00.054291"
     },
     {
       "snapshot_date": "2026-06-24",
@@ -2419,7 +2419,7 @@
       "model_3_price_q1": 37481,
       "model_3_price_median": 38590,
       "model_3_price_q3": 43794,
-      "created_at": "2026-12-08T21:56:32.487638"
+      "created_at": "2026-12-12T03:22:00.054293"
     },
     {
       "snapshot_date": "2026-06-25",
@@ -2445,7 +2445,7 @@
       "model_3_price_q1": 37488,
       "model_3_price_median": 38790,
       "model_3_price_q3": 43146,
-      "created_at": "2026-12-08T21:56:32.487640"
+      "created_at": "2026-12-12T03:22:00.054295"
     },
     {
       "snapshot_date": "2026-06-26",
@@ -2471,7 +2471,7 @@
       "model_3_price_q1": 37448,
       "model_3_price_median": 38790,
       "model_3_price_q3": 43146,
-      "created_at": "2026-12-08T21:56:32.487643"
+      "created_at": "2026-12-12T03:22:00.054297"
     },
     {
       "snapshot_date": "2026-06-27",
@@ -2497,7 +2497,7 @@
       "model_3_price_q1": 37390,
       "model_3_price_median": 38990,
       "model_3_price_q3": 41998,
-      "created_at": "2026-12-08T21:56:32.487645"
+      "created_at": "2026-12-12T03:22:00.054298"
     },
     {
       "snapshot_date": "2026-06-28",
@@ -2523,7 +2523,7 @@
       "model_3_price_q1": 37232,
       "model_3_price_median": 38990,
       "model_3_price_q3": 43794,
-      "created_at": "2026-12-08T21:56:32.487646"
+      "created_at": "2026-12-12T03:22:00.054300"
     },
     {
       "snapshot_date": "2026-06-29",
@@ -2549,7 +2549,7 @@
       "model_3_price_q1": 37232,
       "model_3_price_median": 37497,
       "model_3_price_q3": 43794,
-      "created_at": "2026-12-08T21:56:32.487648"
+      "created_at": "2026-12-12T03:22:00.054302"
     },
     {
       "snapshot_date": "2026-06-30",
@@ -2575,7 +2575,7 @@
       "model_3_price_q1": 37350,
       "model_3_price_median": 38244,
       "model_3_price_q3": 42896,
-      "created_at": "2026-12-08T21:56:32.487650"
+      "created_at": "2026-12-12T03:22:00.054303"
     },
     {
       "snapshot_date": "2026-07-01",
@@ -2601,7 +2601,7 @@
       "model_3_price_q1": 37350,
       "model_3_price_median": 39248,
       "model_3_price_q3": 44396,
-      "created_at": "2026-12-08T21:56:32.487652"
+      "created_at": "2026-12-12T03:22:00.054305"
     },
     {
       "snapshot_date": "2026-07-02",
@@ -2627,7 +2627,7 @@
       "model_3_price_q1": 37350,
       "model_3_price_median": 38244,
       "model_3_price_q3": 42498,
-      "created_at": "2026-12-08T21:56:32.487653"
+      "created_at": "2026-12-12T03:22:00.054307"
     },
     {
       "snapshot_date": "2026-07-03",
@@ -2653,7 +2653,7 @@
       "model_3_price_q1": 37350,
       "model_3_price_median": 38244,
       "model_3_price_q3": 42498,
-      "created_at": "2026-12-08T21:56:32.487655"
+      "created_at": "2026-12-12T03:22:00.054308"
     },
     {
       "snapshot_date": "2026-07-04",
@@ -2679,7 +2679,7 @@
       "model_3_price_q1": 37232,
       "model_3_price_median": 37497,
       "model_3_price_q3": 41498,
-      "created_at": "2026-12-08T21:56:32.487657"
+      "created_at": "2026-12-12T03:22:00.054310"
     },
     {
       "snapshot_date": "2026-07-05",
@@ -2705,7 +2705,7 @@
       "model_3_price_q1": 36996,
       "model_3_price_median": 37497,
       "model_3_price_q3": 40258,
-      "created_at": "2026-12-08T21:56:32.487658"
+      "created_at": "2026-12-12T03:22:00.054312"
     },
     {
       "snapshot_date": "2026-07-06",
@@ -2731,7 +2731,7 @@
       "model_3_price_q1": 36996,
       "model_3_price_median": 37497,
       "model_3_price_q3": 40258,
-      "created_at": "2026-12-08T21:56:32.487660"
+      "created_at": "2026-12-12T03:22:00.054313"
     },
     {
       "snapshot_date": "2026-07-07",
@@ -2757,7 +2757,7 @@
       "model_3_price_q1": 36996,
       "model_3_price_median": 38990,
       "model_3_price_q3": 41488,
-      "created_at": "2026-12-08T21:56:32.487662"
+      "created_at": "2026-12-12T03:22:00.054315"
     },
     {
       "snapshot_date": "2026-07-08",
@@ -2783,7 +2783,7 @@
       "model_3_price_q1": 36996,
       "model_3_price_median": 37497,
       "model_3_price_q3": 40190,
-      "created_at": "2026-12-08T21:56:32.487663"
+      "created_at": "2026-12-12T03:22:00.054317"
     },
     {
       "snapshot_date": "2026-07-10",
@@ -2809,7 +2809,7 @@
       "model_3_price_q1": 36998,
       "model_3_price_median": 37590,
       "model_3_price_q3": 40998,
-      "created_at": "2026-12-08T21:56:32.487665"
+      "created_at": "2026-12-12T03:22:00.054318"
     },
     {
       "snapshot_date": "2026-07-11",
@@ -2835,7 +2835,7 @@
       "model_3_price_q1": 36995,
       "model_3_price_median": 37590,
       "model_3_price_q3": 40998,
-      "created_at": "2026-12-08T21:56:32.487667"
+      "created_at": "2026-12-12T03:22:00.054320"
     },
     {
       "snapshot_date": "2026-07-12",
@@ -2861,7 +2861,7 @@
       "model_3_price_q1": 36998,
       "model_3_price_median": 38990,
       "model_3_price_q3": 41590,
-      "created_at": "2026-12-08T21:56:32.487668"
+      "created_at": "2026-12-12T03:22:00.054322"
     },
     {
       "snapshot_date": "2026-07-13",
@@ -2887,7 +2887,7 @@
       "model_3_price_q1": 37248,
       "model_3_price_median": 38590,
       "model_3_price_q3": 41294,
-      "created_at": "2026-12-08T21:56:32.487670"
+      "created_at": "2026-12-12T03:22:00.054323"
     },
     {
       "snapshot_date": "2026-07-14",
@@ -2913,7 +2913,7 @@
       "model_3_price_q1": 37123,
       "model_3_price_median": 38464,
       "model_3_price_q3": 41442,
-      "created_at": "2026-12-08T21:56:32.487672"
+      "created_at": "2026-12-12T03:22:00.054325"
     },
     {
       "snapshot_date": "2026-07-15",
@@ -2939,7 +2939,7 @@
       "model_3_price_q1": 36846,
       "model_3_price_median": 38464,
       "model_3_price_q3": 41442,
-      "created_at": "2026-12-08T21:56:32.487674"
+      "created_at": "2026-12-12T03:22:00.054327"
     },
     {
       "snapshot_date": "2026-07-16",
@@ -2965,7 +2965,7 @@
       "model_3_price_q1": 37068,
       "model_3_price_median": 38339,
       "model_3_price_q3": 41294,
-      "created_at": "2026-12-08T21:56:32.487675"
+      "created_at": "2026-12-12T03:22:00.054328"
     },
     {
       "snapshot_date": "2026-07-17",
@@ -2991,7 +2991,7 @@
       "model_3_price_q1": 37204,
       "model_3_price_median": 38420,
       "model_3_price_q3": 42192,
-      "created_at": "2026-12-08T21:56:32.487677"
+      "created_at": "2026-12-12T03:22:00.054330"
     },
     {
       "snapshot_date": "2026-07-18",
@@ -3017,7 +3017,7 @@
       "model_3_price_q1": 37620,
       "model_3_price_median": 38791,
       "model_3_price_q3": 43396,
-      "created_at": "2026-12-08T21:56:32.487678"
+      "created_at": "2026-12-12T03:22:00.054331"
     },
     {
       "snapshot_date": "2026-07-19",
@@ -3043,7 +3043,7 @@
       "model_3_price_q1": 37990,
       "model_3_price_median": 39082,
       "model_3_price_q3": 43998,
-      "created_at": "2026-12-08T21:56:32.487680"
+      "created_at": "2026-12-12T03:22:00.054333"
     },
     {
       "snapshot_date": "2026-07-20",
@@ -3069,7 +3069,7 @@
       "model_3_price_q1": 38420,
       "model_3_price_median": 40998,
       "model_3_price_q3": 44994,
-      "created_at": "2026-12-08T21:56:32.487682"
+      "created_at": "2026-12-12T03:22:00.054335"
     },
     {
       "snapshot_date": "2026-07-21",
@@ -3095,7 +3095,7 @@
       "model_3_price_q1": 38420,
       "model_3_price_median": 40998,
       "model_3_price_q3": 44994,
-      "created_at": "2026-12-08T21:56:32.487683"
+      "created_at": "2026-12-12T03:22:00.054337"
     },
     {
       "snapshot_date": "2026-07-22",
@@ -3121,7 +3121,7 @@
       "model_3_price_q1": 38379,
       "model_3_price_median": 39290,
       "model_3_price_q3": 45492,
-      "created_at": "2026-12-08T21:56:32.487685"
+      "created_at": "2026-12-12T03:22:00.054338"
     },
     {
       "snapshot_date": "2026-07-23",
@@ -3147,7 +3147,7 @@
       "model_3_price_q1": 38339,
       "model_3_price_median": 39998,
       "model_3_price_q3": 43998,
-      "created_at": "2026-12-08T21:56:32.487687"
+      "created_at": "2026-12-12T03:22:00.054340"
     },
     {
       "snapshot_date": "2026-07-24",
@@ -3173,7 +3173,7 @@
       "model_3_price_q1": 37494,
       "model_3_price_median": 38582,
       "model_3_price_q3": 42996,
-      "created_at": "2026-12-08T21:56:32.487689"
+      "created_at": "2026-12-12T03:22:00.054342"
     },
     {
       "snapshot_date": "2026-07-25",
@@ -3199,7 +3199,7 @@
       "model_3_price_q1": 37990,
       "model_3_price_median": 39998,
       "model_3_price_q3": 43998,
-      "created_at": "2026-12-08T21:56:32.487690"
+      "created_at": "2026-12-12T03:22:00.054343"
     },
     {
       "snapshot_date": "2026-07-26",
@@ -3225,7 +3225,7 @@
       "model_3_price_q1": 37810,
       "model_3_price_median": 38500,
       "model_3_price_q3": 41794,
-      "created_at": "2026-12-08T21:56:32.487692"
+      "created_at": "2026-12-12T03:22:00.054345"
     },
     {
       "snapshot_date": "2026-07-27",
@@ -3251,7 +3251,7 @@
       "model_3_price_q1": 37810,
       "model_3_price_median": 38500,
       "model_3_price_q3": 41794,
-      "created_at": "2026-12-08T21:56:32.487694"
+      "created_at": "2026-12-12T03:22:00.054347"
     },
     {
       "snapshot_date": "2026-07-28",
@@ -3277,7 +3277,7 @@
       "model_3_price_q1": 37969,
       "model_3_price_median": 39245,
       "model_3_price_q3": 40896,
-      "created_at": "2026-12-08T21:56:32.487695"
+      "created_at": "2026-12-12T03:22:00.054349"
     },
     {
       "snapshot_date": "2026-07-29",
@@ -3303,7 +3303,7 @@
       "model_3_price_q1": 37606,
       "model_3_price_median": 38500,
       "model_3_price_q3": 41794,
-      "created_at": "2026-12-08T21:56:32.487697"
+      "created_at": "2026-12-12T03:22:00.054350"
     },
     {
       "snapshot_date": "2026-07-30",
@@ -3329,7 +3329,7 @@
       "model_3_price_q1": 37847,
       "model_3_price_median": 40494,
       "model_3_price_q3": 44340,
-      "created_at": "2026-12-08T21:56:32.487699"
+      "created_at": "2026-12-12T03:22:00.054352"
     },
     {
       "snapshot_date": "2026-07-31",
@@ -3355,7 +3355,7 @@
       "model_3_price_q1": 37720,
       "model_3_price_median": 39245,
       "model_3_price_q3": 42942,
-      "created_at": "2026-12-08T21:56:32.487701"
+      "created_at": "2026-12-12T03:22:00.054392"
     },
     {
       "snapshot_date": "2026-08-01",
@@ -3381,7 +3381,7 @@
       "model_3_price_q1": 37810,
       "model_3_price_median": 38998,
       "model_3_price_q3": 45070,
-      "created_at": "2026-12-08T21:56:32.487702"
+      "created_at": "2026-12-12T03:22:00.054394"
     },
     {
       "snapshot_date": "2026-08-02",
@@ -3407,7 +3407,7 @@
       "model_3_price_q1": 37900,
       "model_3_price_median": 38550,
       "model_3_price_q3": 40890,
-      "created_at": "2026-12-08T21:56:32.487704"
+      "created_at": "2026-12-12T03:22:00.054396"
     },
     {
       "snapshot_date": "2026-08-03",
@@ -3433,7 +3433,7 @@
       "model_3_price_q1": 38245,
       "model_3_price_median": 38998,
       "model_3_price_q3": 44090,
-      "created_at": "2026-12-08T21:56:32.487706"
+      "created_at": "2026-12-12T03:22:00.054397"
     },
     {
       "snapshot_date": "2026-08-04",
@@ -3459,7 +3459,7 @@
       "model_3_price_q1": 38118,
       "model_3_price_median": 38798,
       "model_3_price_q3": 44340,
-      "created_at": "2026-12-08T21:56:32.487707"
+      "created_at": "2026-12-12T03:22:00.054399"
     },
     {
       "snapshot_date": "2026-08-05",
@@ -3485,7 +3485,7 @@
       "model_3_price_q1": 37638,
       "model_3_price_median": 38550,
       "model_3_price_q3": 44924,
-      "created_at": "2026-12-08T21:56:32.487709"
+      "created_at": "2026-12-12T03:22:00.054401"
     },
     {
       "snapshot_date": "2026-08-06",
@@ -3511,7 +3511,7 @@
       "model_3_price_q1": 37638,
       "model_3_price_median": 38550,
       "model_3_price_q3": 44924,
-      "created_at": "2026-12-08T21:56:32.487710"
+      "created_at": "2026-12-12T03:22:00.054403"
     },
     {
       "snapshot_date": "2026-08-07",
@@ -3537,7 +3537,7 @@
       "model_3_price_q1": 37750,
       "model_3_price_median": 41545,
       "model_3_price_q3": 45591,
-      "created_at": "2026-12-08T21:56:32.487712"
+      "created_at": "2026-12-12T03:22:00.054404"
     },
     {
       "snapshot_date": "2026-08-08",
@@ -3563,7 +3563,7 @@
       "model_3_price_q1": 38000,
       "model_3_price_median": 44590,
       "model_3_price_q3": 46212,
-      "created_at": "2026-12-08T21:56:32.487714"
+      "created_at": "2026-12-12T03:22:00.054406"
     },
     {
       "snapshot_date": "2026-08-09",
@@ -3589,7 +3589,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 38500,
       "model_3_price_q3": 45925,
-      "created_at": "2026-12-08T21:56:32.487717"
+      "created_at": "2026-12-12T03:22:00.054408"
     },
     {
       "snapshot_date": "2026-08-10",
@@ -3615,7 +3615,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 38500,
       "model_3_price_q3": 45925,
-      "created_at": "2026-12-08T21:56:32.487720"
+      "created_at": "2026-12-12T03:22:00.054409"
     },
     {
       "snapshot_date": "2026-08-11",
@@ -3641,7 +3641,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 38500,
       "model_3_price_q3": 45925,
-      "created_at": "2026-12-08T21:56:32.487722"
+      "created_at": "2026-12-12T03:22:00.054411"
     },
     {
       "snapshot_date": "2026-08-12",
@@ -3667,7 +3667,7 @@
       "model_3_price_q1": 37750,
       "model_3_price_median": 42212,
       "model_3_price_q3": 47480,
-      "created_at": "2026-12-08T21:56:32.487724"
+      "created_at": "2026-12-12T03:22:00.054413"
     },
     {
       "snapshot_date": "2026-08-13",
@@ -3693,7 +3693,7 @@
       "model_3_price_q1": 37750,
       "model_3_price_median": 42212,
       "model_3_price_q3": 47480,
-      "created_at": "2026-12-08T21:56:32.487726"
+      "created_at": "2026-12-12T03:22:00.054415"
     },
     {
       "snapshot_date": "2026-08-14",
@@ -3719,7 +3719,7 @@
       "model_3_price_q1": 36240,
       "model_3_price_median": 38500,
       "model_3_price_q3": 46962,
-      "created_at": "2026-12-08T21:56:32.487727"
+      "created_at": "2026-12-12T03:22:00.054417"
     },
     {
       "snapshot_date": "2026-08-15",
@@ -3745,7 +3745,7 @@
       "model_3_price_q1": 36240,
       "model_3_price_median": 38500,
       "model_3_price_q3": 46962,
-      "created_at": "2026-12-08T21:56:32.487729"
+      "created_at": "2026-12-12T03:22:00.054418"
     },
     {
       "snapshot_date": "2026-08-16",
@@ -3771,7 +3771,7 @@
       "model_3_price_q1": 36240,
       "model_3_price_median": 38500,
       "model_3_price_q3": 46962,
-      "created_at": "2026-12-08T21:56:32.487731"
+      "created_at": "2026-12-12T03:22:00.054420"
     },
     {
       "snapshot_date": "2026-08-17",
@@ -3797,7 +3797,7 @@
       "model_3_price_q1": 36240,
       "model_3_price_median": 38500,
       "model_3_price_q3": 46962,
-      "created_at": "2026-12-08T21:56:32.487732"
+      "created_at": "2026-12-12T03:22:00.054422"
     },
     {
       "snapshot_date": "2026-08-18",
@@ -3823,7 +3823,7 @@
       "model_3_price_q1": 36240,
       "model_3_price_median": 38500,
       "model_3_price_q3": 46962,
-      "created_at": "2026-12-08T21:56:32.487734"
+      "created_at": "2026-12-12T03:22:00.054423"
     },
     {
       "snapshot_date": "2026-08-19",
@@ -3849,7 +3849,7 @@
       "model_3_price_q1": 36240,
       "model_3_price_median": 38500,
       "model_3_price_q3": 46962,
-      "created_at": "2026-12-08T21:56:32.487736"
+      "created_at": "2026-12-12T03:22:00.054425"
     },
     {
       "snapshot_date": "2026-08-20",
@@ -3875,7 +3875,7 @@
       "model_3_price_q1": 36870,
       "model_3_price_median": 38875,
       "model_3_price_q3": 46444,
-      "created_at": "2026-12-08T21:56:32.487738"
+      "created_at": "2026-12-12T03:22:00.054427"
     },
     {
       "snapshot_date": "2026-08-21",
@@ -3901,7 +3901,7 @@
       "model_3_price_q1": 37500,
       "model_3_price_median": 39250,
       "model_3_price_q3": 46000,
-      "created_at": "2026-12-08T21:56:32.487739"
+      "created_at": "2026-12-12T03:22:00.054428"
     },
     {
       "snapshot_date": "2026-08-22",
@@ -3927,7 +3927,7 @@
       "model_3_price_q1": 35488,
       "model_3_price_median": 37500,
       "model_3_price_q3": 42212,
-      "created_at": "2026-12-08T21:56:32.487741"
+      "created_at": "2026-12-12T03:22:00.054430"
     },
     {
       "snapshot_date": "2026-08-23",
@@ -3953,7 +3953,7 @@
       "model_3_price_q1": 35865,
       "model_3_price_median": 38000,
       "model_3_price_q3": 46444,
-      "created_at": "2026-12-08T21:56:32.487742"
+      "created_at": "2026-12-12T03:22:00.054432"
     },
     {
       "snapshot_date": "2026-08-24",
@@ -3979,7 +3979,7 @@
       "model_3_price_q1": 35865,
       "model_3_price_median": 38000,
       "model_3_price_q3": 46444,
-      "created_at": "2026-12-08T21:56:32.487744"
+      "created_at": "2026-12-12T03:22:00.054433"
     },
     {
       "snapshot_date": "2026-08-25",
@@ -4005,7 +4005,7 @@
       "model_3_price_q1": 35741,
       "model_3_price_median": 38000,
       "model_3_price_q3": 46444,
-      "created_at": "2026-12-08T21:56:32.487746"
+      "created_at": "2026-12-12T03:22:00.054435"
     },
     {
       "snapshot_date": "2026-08-26",
@@ -4031,7 +4031,7 @@
       "model_3_price_q1": 35995,
       "model_3_price_median": 37500,
       "model_3_price_q3": 38500,
-      "created_at": "2026-12-08T21:56:32.487747"
+      "created_at": "2026-12-12T03:22:00.054437"
     },
     {
       "snapshot_date": "2026-08-27",
@@ -4057,7 +4057,7 @@
       "model_3_price_q1": 35865,
       "model_3_price_median": 37346,
       "model_3_price_q3": 40215,
-      "created_at": "2026-12-08T21:56:32.487749"
+      "created_at": "2026-12-12T03:22:00.054438"
     },
     {
       "snapshot_date": "2026-08-28",
@@ -4083,7 +4083,7 @@
       "model_3_price_q1": 35865,
       "model_3_price_median": 36999,
       "model_3_price_q3": 37769,
-      "created_at": "2026-12-08T21:56:32.487751"
+      "created_at": "2026-12-12T03:22:00.054440"
     },
     {
       "snapshot_date": "2026-08-29",
@@ -4109,7 +4109,7 @@
       "model_3_price_q1": 35865,
       "model_3_price_median": 37345,
       "model_3_price_q3": 38245,
-      "created_at": "2026-12-08T21:56:32.487752"
+      "created_at": "2026-12-12T03:22:00.054442"
     },
     {
       "snapshot_date": "2026-08-30",
@@ -4135,7 +4135,7 @@
       "model_3_price_q1": 35865,
       "model_3_price_median": 37341,
       "model_3_price_q3": 38245,
-      "created_at": "2026-12-08T21:56:32.487754"
+      "created_at": "2026-12-12T03:22:00.054444"
     },
     {
       "snapshot_date": "2026-08-31",
@@ -4161,7 +4161,7 @@
       "model_3_price_q1": 35995,
       "model_3_price_median": 37653,
       "model_3_price_q3": 37995,
-      "created_at": "2026-12-08T21:56:32.487756"
+      "created_at": "2026-12-12T03:22:00.054445"
     },
     {
       "snapshot_date": "2026-09-01",
@@ -4187,7 +4187,7 @@
       "model_3_price_q1": 35995,
       "model_3_price_median": 37653,
       "model_3_price_q3": 37995,
-      "created_at": "2026-12-08T21:56:32.487758"
+      "created_at": "2026-12-12T03:22:00.054447"
     },
     {
       "snapshot_date": "2026-09-02",
@@ -4213,7 +4213,7 @@
       "model_3_price_q1": 35995,
       "model_3_price_median": 37653,
       "model_3_price_q3": 37995,
-      "created_at": "2026-12-08T21:56:32.487759"
+      "created_at": "2026-12-12T03:22:00.054449"
     },
     {
       "snapshot_date": "2026-09-03",
@@ -4239,7 +4239,7 @@
       "model_3_price_q1": 36617,
       "model_3_price_median": 37822,
       "model_3_price_q3": 40629,
-      "created_at": "2026-12-08T21:56:32.487761"
+      "created_at": "2026-12-12T03:22:00.054450"
     },
     {
       "snapshot_date": "2026-09-04",
@@ -4265,7 +4265,7 @@
       "model_3_price_q1": 36493,
       "model_3_price_median": 37653,
       "model_3_price_q3": 37995,
-      "created_at": "2026-12-08T21:56:32.487763"
+      "created_at": "2026-12-12T03:22:00.054452"
     },
     {
       "snapshot_date": "2026-09-05",
@@ -4291,7 +4291,7 @@
       "model_3_price_q1": 36493,
       "model_3_price_median": 37653,
       "model_3_price_q3": 37995,
-      "created_at": "2026-12-08T21:56:32.487764"
+      "created_at": "2026-12-12T03:22:00.054454"
     },
     {
       "snapshot_date": "2026-09-06",
@@ -4317,7 +4317,7 @@
       "model_3_price_q1": 36493,
       "model_3_price_median": 37653,
       "model_3_price_q3": 37995,
-      "created_at": "2026-12-08T21:56:32.487766"
+      "created_at": "2026-12-12T03:22:00.054455"
     },
     {
       "snapshot_date": "2026-09-07",
@@ -4343,7 +4343,7 @@
       "model_3_price_q1": 36244,
       "model_3_price_median": 37653,
       "model_3_price_q3": 39378,
-      "created_at": "2026-12-08T21:56:32.487768"
+      "created_at": "2026-12-12T03:22:00.054457"
     },
     {
       "snapshot_date": "2026-09-08",
@@ -4369,7 +4369,7 @@
       "model_3_price_q1": 36495,
       "model_3_price_median": 37653,
       "model_3_price_q3": 37995,
-      "created_at": "2026-12-08T21:56:32.487770"
+      "created_at": "2026-12-12T03:22:00.054458"
     },
     {
       "snapshot_date": "2026-09-09",
@@ -4395,7 +4395,7 @@
       "model_3_price_q1": 35635,
       "model_3_price_median": 36990,
       "model_3_price_q3": 39378,
-      "created_at": "2026-12-08T21:56:32.487771"
+      "created_at": "2026-12-12T03:22:00.054460"
     },
     {
       "snapshot_date": "2026-09-10",
@@ -4421,7 +4421,7 @@
       "model_3_price_q1": 35306,
       "model_3_price_median": 36742,
       "model_3_price_q3": 37894,
-      "created_at": "2026-12-08T21:56:32.487773"
+      "created_at": "2026-12-12T03:22:00.054462"
     },
     {
       "snapshot_date": "2026-09-11",
@@ -4447,7 +4447,7 @@
       "model_3_price_q1": 35306,
       "model_3_price_median": 36742,
       "model_3_price_q3": 37894,
-      "created_at": "2026-12-08T21:56:32.487774"
+      "created_at": "2026-12-12T03:22:00.054464"
     },
     {
       "snapshot_date": "2026-09-12",
@@ -4473,7 +4473,7 @@
       "model_3_price_q1": 35306,
       "model_3_price_median": 36742,
       "model_3_price_q3": 37894,
-      "created_at": "2026-12-08T21:56:32.487776"
+      "created_at": "2026-12-12T03:22:00.054467"
     },
     {
       "snapshot_date": "2026-09-13",
@@ -4499,7 +4499,7 @@
       "model_3_price_q1": 35924,
       "model_3_price_median": 36742,
       "model_3_price_q3": 38639,
-      "created_at": "2026-12-08T21:56:32.487778"
+      "created_at": "2026-12-12T03:22:00.054468"
     },
     {
       "snapshot_date": "2026-09-14",
@@ -4525,7 +4525,7 @@
       "model_3_price_q1": 36368,
       "model_3_price_median": 37591,
       "model_3_price_q3": 39284,
-      "created_at": "2026-12-08T21:56:32.487780"
+      "created_at": "2026-12-12T03:22:00.054470"
     },
     {
       "snapshot_date": "2026-09-15",
@@ -4551,7 +4551,7 @@
       "model_3_price_q1": 36368,
       "model_3_price_median": 37591,
       "model_3_price_q3": 39284,
-      "created_at": "2026-12-08T21:56:32.487781"
+      "created_at": "2026-12-12T03:22:00.054472"
     },
     {
       "snapshot_date": "2026-09-15",
@@ -4577,7 +4577,7 @@
       "model_3_price_q1": 35467,
       "model_3_price_median": 37148,
       "model_3_price_q3": 40522,
-      "created_at": "2026-12-08T21:56:32.487783"
+      "created_at": "2026-12-12T03:22:00.054474"
     },
     {
       "snapshot_date": "2026-09-16",
@@ -4603,7 +4603,7 @@
       "model_3_price_q1": 35896,
       "model_3_price_median": 37591,
       "model_3_price_q3": 39050,
-      "created_at": "2026-12-08T21:56:32.487785"
+      "created_at": "2026-12-12T03:22:00.054476"
     },
     {
       "snapshot_date": "2026-09-16",
@@ -4629,7 +4629,7 @@
       "model_3_price_q1": 33995,
       "model_3_price_median": 36990,
       "model_3_price_q3": 39705,
-      "created_at": "2026-12-08T21:56:32.487786"
+      "created_at": "2026-12-12T03:22:00.054477"
     },
     {
       "snapshot_date": "2026-09-17",
@@ -4655,7 +4655,7 @@
       "model_3_price_q1": 35845,
       "model_3_price_median": 36990,
       "model_3_price_q3": 40105,
-      "created_at": "2026-12-08T21:56:32.487788"
+      "created_at": "2026-12-12T03:22:00.054479"
     },
     {
       "snapshot_date": "2026-09-17",
@@ -4681,7 +4681,7 @@
       "model_3_price_q1": 35376,
       "model_3_price_median": 36990,
       "model_3_price_q3": 39705,
-      "created_at": "2026-12-08T21:56:32.487791"
+      "created_at": "2026-12-12T03:22:00.054481"
     },
     {
       "snapshot_date": "2026-09-18",
@@ -4707,7 +4707,7 @@
       "model_3_price_q1": 36656,
       "model_3_price_median": 38745,
       "model_3_price_q3": 43062,
-      "created_at": "2026-12-08T21:56:32.487793"
+      "created_at": "2026-12-12T03:22:00.054482"
     },
     {
       "snapshot_date": "2026-09-18",
@@ -4733,7 +4733,7 @@
       "model_3_price_q1": 34686,
       "model_3_price_median": 36990,
       "model_3_price_q3": 40594,
-      "created_at": "2026-12-08T21:56:32.487795"
+      "created_at": "2026-12-12T03:22:00.054484"
     },
     {
       "snapshot_date": "2026-09-19",
@@ -4759,7 +4759,7 @@
       "model_3_price_q1": 36656,
       "model_3_price_median": 37992,
       "model_3_price_q3": 39952,
-      "created_at": "2026-12-08T21:56:32.487796"
+      "created_at": "2026-12-12T03:22:00.054486"
     },
     {
       "snapshot_date": "2026-09-19",
@@ -4785,7 +4785,7 @@
       "model_3_price_q1": 35406,
       "model_3_price_median": 36990,
       "model_3_price_q3": 42392,
-      "created_at": "2026-12-08T21:56:32.487798"
+      "created_at": "2026-12-12T03:22:00.054487"
     },
     {
       "snapshot_date": "2026-09-20",
@@ -4811,7 +4811,7 @@
       "model_3_price_q1": 37240,
       "model_3_price_median": 37994,
       "model_3_price_q3": 39952,
-      "created_at": "2026-12-08T21:56:32.487800"
+      "created_at": "2026-12-12T03:22:00.054489"
     },
     {
       "snapshot_date": "2026-09-20",
@@ -4837,7 +4837,7 @@
       "model_3_price_q1": 33992,
       "model_3_price_median": 36990,
       "model_3_price_q3": 42669,
-      "created_at": "2026-12-08T21:56:32.487802"
+      "created_at": "2026-12-12T03:22:00.054491"
     },
     {
       "snapshot_date": "2026-09-21",
@@ -4863,7 +4863,7 @@
       "model_3_price_q1": 37240,
       "model_3_price_median": 37994,
       "model_3_price_q3": 39952,
-      "created_at": "2026-12-08T21:56:32.487803"
+      "created_at": "2026-12-12T03:22:00.054492"
     },
     {
       "snapshot_date": "2026-09-21",
@@ -4889,7 +4889,7 @@
       "model_3_price_q1": 33972,
       "model_3_price_median": 36839,
       "model_3_price_q3": 41036,
-      "created_at": "2026-12-08T21:56:32.487805"
+      "created_at": "2026-12-12T03:22:00.054494"
     },
     {
       "snapshot_date": "2026-09-22",
@@ -4915,7 +4915,7 @@
       "model_3_price_q1": 37990,
       "model_3_price_median": 37995,
       "model_3_price_q3": 40105,
-      "created_at": "2026-12-08T21:56:32.487807"
+      "created_at": "2026-12-12T03:22:00.054496"
     },
     {
       "snapshot_date": "2026-09-22",
@@ -4941,7 +4941,7 @@
       "model_3_price_q1": 33956,
       "model_3_price_median": 36991,
       "model_3_price_q3": 44912,
-      "created_at": "2026-12-08T21:56:32.487808"
+      "created_at": "2026-12-12T03:22:00.054498"
     },
     {
       "snapshot_date": "2026-09-23",
@@ -4967,7 +4967,7 @@
       "model_3_price_q1": 37740,
       "model_3_price_median": 37994,
       "model_3_price_q3": 39648,
-      "created_at": "2026-12-08T21:56:32.487810"
+      "created_at": "2026-12-12T03:22:00.054499"
     },
     {
       "snapshot_date": "2026-09-23",
@@ -4993,7 +4993,7 @@
       "model_3_price_q1": 33616,
       "model_3_price_median": 38719,
       "model_3_price_q3": 44990,
-      "created_at": "2026-12-08T21:56:32.487812"
+      "created_at": "2026-12-12T03:22:00.054501"
     },
     {
       "snapshot_date": "2026-09-24",
@@ -5019,7 +5019,7 @@
       "model_3_price_q1": 37240,
       "model_3_price_median": 38742,
       "model_3_price_q3": 39952,
-      "created_at": "2026-12-08T21:56:32.487813"
+      "created_at": "2026-12-12T03:22:00.054503"
     },
     {
       "snapshot_date": "2026-09-24",
@@ -5045,7 +5045,7 @@
       "model_3_price_q1": 33480,
       "model_3_price_median": 37873,
       "model_3_price_q3": 44748,
-      "created_at": "2026-12-08T21:56:32.487815"
+      "created_at": "2026-12-12T03:22:00.054504"
     },
     {
       "snapshot_date": "2026-09-25",
@@ -5071,7 +5071,7 @@
       "model_3_price_q1": 37490,
       "model_3_price_median": 38576,
       "model_3_price_q3": 39242,
-      "created_at": "2026-12-08T21:56:32.487817"
+      "created_at": "2026-12-12T03:22:00.054506"
     },
     {
       "snapshot_date": "2026-09-25",
@@ -5097,7 +5097,7 @@
       "model_3_price_q1": 33490,
       "model_3_price_median": 38598,
       "model_3_price_q3": 41998,
-      "created_at": "2026-12-08T21:56:32.487819"
+      "created_at": "2026-12-12T03:22:00.054508"
     },
     {
       "snapshot_date": "2026-09-26",
@@ -5123,7 +5123,7 @@
       "model_3_price_q1": 37490,
       "model_3_price_median": 38576,
       "model_3_price_q3": 39240,
-      "created_at": "2026-12-08T21:56:32.487821"
+      "created_at": "2026-12-12T03:22:00.054509"
     },
     {
       "snapshot_date": "2026-09-26",
@@ -5149,7 +5149,7 @@
       "model_3_price_q1": 33736,
       "model_3_price_median": 38998,
       "model_3_price_q3": 44562,
-      "created_at": "2026-12-08T21:56:32.487822"
+      "created_at": "2026-12-12T03:22:00.054511"
     },
     {
       "snapshot_date": "2026-09-27",
@@ -5175,7 +5175,7 @@
       "model_3_price_q1": 38180,
       "model_3_price_median": 39240,
       "model_3_price_q3": 40869,
-      "created_at": "2026-12-08T21:56:32.487824"
+      "created_at": "2026-12-12T03:22:00.054513"
     },
     {
       "snapshot_date": "2026-09-27",
@@ -5201,7 +5201,7 @@
       "model_3_price_q1": 33736,
       "model_3_price_median": 38990,
       "model_3_price_q3": 43243,
-      "created_at": "2026-12-08T21:56:32.487826"
+      "created_at": "2026-12-12T03:22:00.054515"
     },
     {
       "snapshot_date": "2026-09-28",
@@ -5227,7 +5227,7 @@
       "model_3_price_q1": 38576,
       "model_3_price_median": 38990,
       "model_3_price_q3": 39495,
-      "created_at": "2026-12-08T21:56:32.487827"
+      "created_at": "2026-12-12T03:22:00.054516"
     },
     {
       "snapshot_date": "2026-09-28",
@@ -5253,7 +5253,7 @@
       "model_3_price_q1": 33995,
       "model_3_price_median": 39705,
       "model_3_price_q3": 42590,
-      "created_at": "2026-12-08T21:56:32.487829"
+      "created_at": "2026-12-12T03:22:00.054518"
     },
     {
       "snapshot_date": "2026-09-29",
@@ -5279,7 +5279,7 @@
       "model_3_price_q1": 38724,
       "model_3_price_median": 38990,
       "model_3_price_q3": 39493,
-      "created_at": "2026-12-08T21:56:32.487831"
+      "created_at": "2026-12-12T03:22:00.054520"
     },
     {
       "snapshot_date": "2026-09-29",
@@ -5305,7 +5305,7 @@
       "model_3_price_q1": 33736,
       "model_3_price_median": 38598,
       "model_3_price_q3": 41498,
-      "created_at": "2026-12-08T21:56:32.487833"
+      "created_at": "2026-12-12T03:22:00.054521"
     },
     {
       "snapshot_date": "2026-10-03",
@@ -5331,7 +5331,7 @@
       "model_3_price_q1": 38180,
       "model_3_price_median": 38931,
       "model_3_price_q3": 42736,
-      "created_at": "2026-12-08T21:56:32.487834"
+      "created_at": "2026-12-12T03:22:00.054523"
     },
     {
       "snapshot_date": "2026-10-03",
@@ -5357,7 +5357,7 @@
       "model_3_price_q1": 33502,
       "model_3_price_median": 37994,
       "model_3_price_q3": 41998,
-      "created_at": "2026-12-08T21:56:32.487836"
+      "created_at": "2026-12-12T03:22:00.054525"
     },
     {
       "snapshot_date": "2026-10-04",
@@ -5383,7 +5383,7 @@
       "model_3_price_q1": 38180,
       "model_3_price_median": 38931,
       "model_3_price_q3": 42736,
-      "created_at": "2026-12-08T21:56:32.487838"
+      "created_at": "2026-12-12T03:22:00.054526"
     },
     {
       "snapshot_date": "2026-10-04",
@@ -5409,7 +5409,7 @@
       "model_3_price_q1": 33510,
       "model_3_price_median": 37998,
       "model_3_price_q3": 41998,
-      "created_at": "2026-12-08T21:56:32.487839"
+      "created_at": "2026-12-12T03:22:00.054528"
     },
     {
       "snapshot_date": "2026-10-05",
@@ -5435,7 +5435,7 @@
       "model_3_price_q1": 38643,
       "model_3_price_median": 39084,
       "model_3_price_q3": 41847,
-      "created_at": "2026-12-08T21:56:32.487841"
+      "created_at": "2026-12-12T03:22:00.054530"
     },
     {
       "snapshot_date": "2026-10-05",
@@ -5461,7 +5461,7 @@
       "model_3_price_q1": 34494,
       "model_3_price_median": 38196,
       "model_3_price_q3": 41485,
-      "created_at": "2026-12-08T21:56:32.487843"
+      "created_at": "2026-12-12T03:22:00.054531"
     },
     {
       "snapshot_date": "2026-10-06",
@@ -5487,7 +5487,7 @@
       "model_3_price_q1": 36990,
       "model_3_price_median": 38872,
       "model_3_price_q3": 41998,
-      "created_at": "2026-12-08T21:56:32.487844"
+      "created_at": "2026-12-12T03:22:00.054533"
     },
     {
       "snapshot_date": "2026-10-06",
@@ -5513,7 +5513,7 @@
       "model_3_price_q1": 33995,
       "model_3_price_median": 38394,
       "model_3_price_q3": 41170,
-      "created_at": "2026-12-08T21:56:32.487846"
+      "created_at": "2026-12-12T03:22:00.054535"
     },
     {
       "snapshot_date": "2026-10-07",
@@ -5539,7 +5539,7 @@
       "model_3_price_q1": 37560,
       "model_3_price_median": 38872,
       "model_3_price_q3": 41696,
-      "created_at": "2026-12-08T21:56:32.487848"
+      "created_at": "2026-12-12T03:22:00.054537"
     },
     {
       "snapshot_date": "2026-10-07",
@@ -5565,7 +5565,7 @@
       "model_3_price_q1": 33866,
       "model_3_price_median": 38196,
       "model_3_price_q3": 41030,
-      "created_at": "2026-12-08T21:56:32.487850"
+      "created_at": "2026-12-12T03:22:00.054538"
     },
     {
       "snapshot_date": "2026-10-08",
@@ -5591,7 +5591,7 @@
       "model_3_price_q1": 37386,
       "model_3_price_median": 38858,
       "model_3_price_q3": 40870,
-      "created_at": "2026-12-08T21:56:32.487851"
+      "created_at": "2026-12-12T03:22:00.054542"
     },
     {
       "snapshot_date": "2026-10-08",
@@ -5617,7 +5617,7 @@
       "model_3_price_q1": 34671,
       "model_3_price_median": 39142,
       "model_3_price_q3": 40903,
-      "created_at": "2026-12-08T21:56:32.487853"
+      "created_at": "2026-12-12T03:22:00.054544"
     },
     {
       "snapshot_date": "2026-10-09",
@@ -5643,7 +5643,7 @@
       "model_3_price_q1": 38843,
       "model_3_price_median": 41395,
       "model_3_price_q3": 42990,
-      "created_at": "2026-12-08T21:56:32.487855"
+      "created_at": "2026-12-12T03:22:00.054545"
     },
     {
       "snapshot_date": "2026-10-09",
@@ -5669,7 +5669,7 @@
       "model_3_price_q1": 33992,
       "model_3_price_median": 38010,
       "model_3_price_q3": 40822,
-      "created_at": "2026-12-08T21:56:32.487856"
+      "created_at": "2026-12-12T03:22:00.054547"
     },
     {
       "snapshot_date": "2026-10-10",
@@ -5695,7 +5695,7 @@
       "model_3_price_q1": 38776,
       "model_3_price_median": 40134,
       "model_3_price_q3": 42246,
-      "created_at": "2026-12-08T21:56:32.487858"
+      "created_at": "2026-12-12T03:22:00.054549"
     },
     {
       "snapshot_date": "2026-10-10",
@@ -5721,7 +5721,7 @@
       "model_3_price_q1": 36964,
       "model_3_price_median": 39891,
       "model_3_price_q3": 41998,
-      "created_at": "2026-12-08T21:56:32.487860"
+      "created_at": "2026-12-12T03:22:00.054551"
     },
     {
       "snapshot_date": "2026-10-11",
@@ -5747,7 +5747,7 @@
       "model_3_price_q1": 38843,
       "model_3_price_median": 41395,
       "model_3_price_q3": 41998,
-      "created_at": "2026-12-08T21:56:32.487861"
+      "created_at": "2026-12-12T03:22:00.054553"
     },
     {
       "snapshot_date": "2026-10-11",
@@ -5773,7 +5773,7 @@
       "model_3_price_q1": 36931,
       "model_3_price_median": 38990,
       "model_3_price_q3": 41998,
-      "created_at": "2026-12-08T21:56:32.487864"
+      "created_at": "2026-12-12T03:22:00.054554"
     },
     {
       "snapshot_date": "2026-10-12",
@@ -5799,7 +5799,7 @@
       "model_3_price_q1": 38858,
       "model_3_price_median": 41395,
       "model_3_price_q3": 41994,
-      "created_at": "2026-12-08T21:56:32.487866"
+      "created_at": "2026-12-12T03:22:00.054556"
     },
     {
       "snapshot_date": "2026-10-12",
@@ -5825,7 +5825,7 @@
       "model_3_price_q1": 36872,
       "model_3_price_median": 38319,
       "model_3_price_q3": 41605,
-      "created_at": "2026-12-08T21:56:32.487868"
+      "created_at": "2026-12-12T03:22:00.054557"
     },
     {
       "snapshot_date": "2026-10-13",
@@ -5851,7 +5851,7 @@
       "model_3_price_q1": 38858,
       "model_3_price_median": 41395,
       "model_3_price_q3": 41994,
-      "created_at": "2026-12-08T21:56:32.487870"
+      "created_at": "2026-12-12T03:22:00.054559"
     },
     {
       "snapshot_date": "2026-10-13",
@@ -5877,7 +5877,7 @@
       "model_3_price_q1": 36931,
       "model_3_price_median": 38278,
       "model_3_price_q3": 41170,
-      "created_at": "2026-12-08T21:56:32.487872"
+      "created_at": "2026-12-12T03:22:00.054561"
     },
     {
       "snapshot_date": "2026-10-14",
@@ -5903,7 +5903,7 @@
       "model_3_price_q1": 38843,
       "model_3_price_median": 39410,
       "model_3_price_q3": 41990,
-      "created_at": "2026-12-08T21:56:32.487873"
+      "created_at": "2026-12-12T03:22:00.054563"
     },
     {
       "snapshot_date": "2026-10-14",
@@ -5929,7 +5929,7 @@
       "model_3_price_q1": 36753,
       "model_3_price_median": 38144,
       "model_3_price_q3": 41791,
-      "created_at": "2026-12-08T21:56:32.487875"
+      "created_at": "2026-12-12T03:22:00.054566"
     },
     {
       "snapshot_date": "2026-10-15",
@@ -5955,7 +5955,7 @@
       "model_3_price_q1": 38843,
       "model_3_price_median": 39410,
       "model_3_price_q3": 41990,
-      "created_at": "2026-12-08T21:56:32.487877"
+      "created_at": "2026-12-12T03:22:00.054568"
     },
     {
       "snapshot_date": "2026-10-15",
@@ -5981,7 +5981,7 @@
       "model_3_price_q1": 36872,
       "model_3_price_median": 38434,
       "model_3_price_q3": 42306,
-      "created_at": "2026-12-08T21:56:32.487879"
+      "created_at": "2026-12-12T03:22:00.054571"
     },
     {
       "snapshot_date": "2026-10-16",
@@ -6007,7 +6007,7 @@
       "model_3_price_q1": 38843,
       "model_3_price_median": 38990,
       "model_3_price_q3": 41395,
-      "created_at": "2026-12-08T21:56:32.487881"
+      "created_at": "2026-12-12T03:22:00.054573"
     },
     {
       "snapshot_date": "2026-10-16",
@@ -6033,7 +6033,7 @@
       "model_3_price_q1": 36948,
       "model_3_price_median": 38434,
       "model_3_price_q3": 42546,
-      "created_at": "2026-12-08T21:56:32.487882"
+      "created_at": "2026-12-12T03:22:00.054575"
     },
     {
       "snapshot_date": "2026-10-17",
@@ -6059,7 +6059,7 @@
       "model_3_price_q1": 38643,
       "model_3_price_median": 38931,
       "model_3_price_q3": 40899,
-      "created_at": "2026-12-08T21:56:32.487884"
+      "created_at": "2026-12-12T03:22:00.054576"
     },
     {
       "snapshot_date": "2026-10-17",
@@ -6085,7 +6085,7 @@
       "model_3_price_q1": 36812,
       "model_3_price_median": 38278,
       "model_3_price_q3": 43186,
-      "created_at": "2026-12-08T21:56:32.487886"
+      "created_at": "2026-12-12T03:22:00.054578"
     },
     {
       "snapshot_date": "2026-10-18",
@@ -6111,7 +6111,7 @@
       "model_3_price_q1": 38576,
       "model_3_price_median": 38990,
       "model_3_price_q3": 41395,
-      "created_at": "2026-12-08T21:56:32.487889"
+      "created_at": "2026-12-12T03:22:00.054579"
     },
     {
       "snapshot_date": "2026-10-18",
@@ -6137,7 +6137,7 @@
       "model_3_price_q1": 36196,
       "model_3_price_median": 38493,
       "model_3_price_q3": 42338,
-      "created_at": "2026-12-08T21:56:32.487891"
+      "created_at": "2026-12-12T03:22:00.054581"
     },
     {
       "snapshot_date": "2026-10-19",
@@ -6163,7 +6163,7 @@
       "model_3_price_q1": 38076,
       "model_3_price_median": 39704,
       "model_3_price_q3": 41544,
-      "created_at": "2026-12-08T21:56:32.487894"
+      "created_at": "2026-12-12T03:22:00.054583"
     },
     {
       "snapshot_date": "2026-10-19",
@@ -6189,7 +6189,7 @@
       "model_3_price_q1": 36584,
       "model_3_price_median": 38493,
       "model_3_price_q3": 41584,
-      "created_at": "2026-12-08T21:56:32.487895"
+      "created_at": "2026-12-12T03:22:00.054585"
     },
     {
       "snapshot_date": "2026-10-20",
@@ -6215,7 +6215,7 @@
       "model_3_price_q1": 38076,
       "model_3_price_median": 39200,
       "model_3_price_q3": 40348,
-      "created_at": "2026-12-08T21:56:32.487897"
+      "created_at": "2026-12-12T03:22:00.054586"
     },
     {
       "snapshot_date": "2026-10-20",
@@ -6241,7 +6241,7 @@
       "model_3_price_q1": 36597,
       "model_3_price_median": 38542,
       "model_3_price_q3": 42168,
-      "created_at": "2026-12-08T21:56:32.487899"
+      "created_at": "2026-12-12T03:22:00.054588"
     },
     {
       "snapshot_date": "2026-10-21",
@@ -6267,7 +6267,7 @@
       "model_3_price_q1": 38076,
       "model_3_price_median": 39200,
       "model_3_price_q3": 40790,
-      "created_at": "2026-12-08T21:56:32.487900"
+      "created_at": "2026-12-12T03:22:00.054590"
     },
     {
       "snapshot_date": "2026-10-21",
@@ -6293,7 +6293,7 @@
       "model_3_price_q1": 36367,
       "model_3_price_median": 38246,
       "model_3_price_q3": 42933,
-      "created_at": "2026-12-08T21:56:32.487902"
+      "created_at": "2026-12-12T03:22:00.054591"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6319,7 +6319,7 @@
       "model_3_price_q1": 38076,
       "model_3_price_median": 39200,
       "model_3_price_q3": 40522,
-      "created_at": "2026-12-08T21:56:32.487904"
+      "created_at": "2026-12-12T03:22:00.054593"
     },
     {
       "snapshot_date": "2026-10-22",
@@ -6345,7 +6345,7 @@
       "model_3_price_q1": 36584,
       "model_3_price_median": 38493,
       "model_3_price_q3": 43186,
-      "created_at": "2026-12-08T21:56:32.487906"
+      "created_at": "2026-12-12T03:22:00.054595"
     },
     {
       "snapshot_date": "2026-10-23",
@@ -6371,7 +6371,7 @@
       "model_3_price_q1": 38576,
       "model_3_price_median": 38990,
       "model_3_price_q3": 40500,
-      "created_at": "2026-12-08T21:56:32.487907"
+      "created_at": "2026-12-12T03:22:00.054597"
     },
     {
       "snapshot_date": "2026-10-23",
@@ -6397,7 +6397,7 @@
       "model_3_price_q1": 37073,
       "model_3_price_median": 39590,
       "model_3_price_q3": 43915,
-      "created_at": "2026-12-08T21:56:32.487909"
+      "created_at": "2026-12-12T03:22:00.054598"
     },
     {
       "snapshot_date": "2026-10-24",
@@ -6423,7 +6423,7 @@
       "model_3_price_q1": 37074,
       "model_3_price_median": 38990,
       "model_3_price_q3": 40294,
-      "created_at": "2026-12-08T21:56:32.487911"
+      "created_at": "2026-12-12T03:22:00.054600"
     },
     {
       "snapshot_date": "2026-10-24",
@@ -6449,7 +6449,7 @@
       "model_3_price_q1": 36851,
       "model_3_price_median": 39242,
       "model_3_price_q3": 44359,
-      "created_at": "2026-12-08T21:56:32.487912"
+      "created_at": "2026-12-12T03:22:00.054602"
     },
     {
       "snapshot_date": "2026-11-01",
@@ -6475,7 +6475,7 @@
       "model_3_price_q1": 39724,
       "model_3_price_median": 42950,
       "model_3_price_q3": 43694,
-      "created_at": "2026-12-08T21:56:32.487914"
+      "created_at": "2026-12-12T03:22:00.054603"
     },
     {
       "snapshot_date": "2026-11-01",
@@ -6501,7 +6501,7 @@
       "model_3_price_q1": 35644,
       "model_3_price_median": 38598,
       "model_3_price_q3": 40884,
-      "created_at": "2026-12-08T21:56:32.487916"
+      "created_at": "2026-12-12T03:22:00.054605"
     },
     {
       "snapshot_date": "2026-11-02",
@@ -6527,7 +6527,7 @@
       "model_3_price_q1": 40872,
       "model_3_price_median": 42950,
       "model_3_price_q3": 43397,
-      "created_at": "2026-12-08T21:56:32.487918"
+      "created_at": "2026-12-12T03:22:00.054607"
     },
     {
       "snapshot_date": "2026-11-02",
@@ -6553,7 +6553,7 @@
       "model_3_price_q1": 35389,
       "model_3_price_median": 39391,
       "model_3_price_q3": 42998,
-      "created_at": "2026-12-08T21:56:32.487919"
+      "created_at": "2026-12-12T03:22:00.054608"
     },
     {
       "snapshot_date": "2026-11-03",
@@ -6579,7 +6579,7 @@
       "model_3_price_q1": 40872,
       "model_3_price_median": 42950,
       "model_3_price_q3": 43397,
-      "created_at": "2026-12-08T21:56:32.487921"
+      "created_at": "2026-12-12T03:22:00.054610"
     },
     {
       "snapshot_date": "2026-11-03",
@@ -6605,7 +6605,7 @@
       "model_3_price_q1": 35995,
       "model_3_price_median": 38598,
       "model_3_price_q3": 42994,
-      "created_at": "2026-12-08T21:56:32.487923"
+      "created_at": "2026-12-12T03:22:00.054612"
     },
     {
       "snapshot_date": "2026-11-04",
@@ -6631,7 +6631,7 @@
       "model_3_price_q1": 40872,
       "model_3_price_median": 42950,
       "model_3_price_q3": 43397,
-      "created_at": "2026-12-08T21:56:32.487925"
+      "created_at": "2026-12-12T03:22:00.054614"
     },
     {
       "snapshot_date": "2026-11-04",
@@ -6657,7 +6657,7 @@
       "model_3_price_q1": 35074,
       "model_3_price_median": 38288,
       "model_3_price_q3": 41366,
-      "created_at": "2026-12-08T21:56:32.487927"
+      "created_at": "2026-12-12T03:22:00.054615"
     },
     {
       "snapshot_date": "2026-11-05",
@@ -6683,7 +6683,7 @@
       "model_3_price_q1": 40776,
       "model_3_price_median": 42950,
       "model_3_price_q3": 43397,
-      "created_at": "2026-12-08T21:56:32.487928"
+      "created_at": "2026-12-12T03:22:00.054619"
     },
     {
       "snapshot_date": "2026-11-05",
@@ -6709,7 +6709,7 @@
       "model_3_price_q1": 34971,
       "model_3_price_median": 38087,
       "model_3_price_q3": 41871,
-      "created_at": "2026-12-08T21:56:32.487930"
+      "created_at": "2026-12-12T03:22:00.054620"
     },
     {
       "snapshot_date": "2026-11-06",
@@ -6735,7 +6735,7 @@
       "model_3_price_q1": 38785,
       "model_3_price_median": 40776,
       "model_3_price_q3": 43174,
-      "created_at": "2026-12-08T21:56:32.487932"
+      "created_at": "2026-12-12T03:22:00.054622"
     },
     {
       "snapshot_date": "2026-11-06",
@@ -6761,7 +6761,7 @@
       "model_3_price_q1": 35971,
       "model_3_price_median": 39288,
       "model_3_price_q3": 43857,
-      "created_at": "2026-12-08T21:56:32.487933"
+      "created_at": "2026-12-12T03:22:00.054623"
     },
     {
       "snapshot_date": "2026-11-07",
@@ -6787,7 +6787,7 @@
       "model_3_price_q1": 39294,
       "model_3_price_median": 40776,
       "model_3_price_q3": 43174,
-      "created_at": "2026-12-08T21:56:32.487935"
+      "created_at": "2026-12-12T03:22:00.054625"
     },
     {
       "snapshot_date": "2026-11-07",
@@ -6813,7 +6813,7 @@
       "model_3_price_q1": 35829,
       "model_3_price_median": 38985,
       "model_3_price_q3": 44446,
-      "created_at": "2026-12-08T21:56:32.487937"
+      "created_at": "2026-12-12T03:22:00.054627"
     },
     {
       "snapshot_date": "2026-11-08",
@@ -6839,7 +6839,7 @@
       "model_3_price_q1": 39294,
       "model_3_price_median": 40579,
       "model_3_price_q3": 43174,
-      "created_at": "2026-12-08T21:56:32.487938"
+      "created_at": "2026-12-12T03:22:00.054629"
     },
     {
       "snapshot_date": "2026-11-08",
@@ -6865,7 +6865,7 @@
       "model_3_price_q1": 35695,
       "model_3_price_median": 38985,
       "model_3_price_q3": 44894,
-      "created_at": "2026-12-08T21:56:32.487940"
+      "created_at": "2026-12-12T03:22:00.054631"
     },
     {
       "snapshot_date": "2026-11-09",
@@ -6891,7 +6891,7 @@
       "model_3_price_q1": 39144,
       "model_3_price_median": 40086,
       "model_3_price_q3": 42357,
-      "created_at": "2026-12-08T21:56:32.487943"
+      "created_at": "2026-12-12T03:22:00.054632"
     },
     {
       "snapshot_date": "2026-11-09",
@@ -6917,7 +6917,7 @@
       "model_3_price_q1": 35896,
       "model_3_price_median": 39288,
       "model_3_price_q3": 45361,
-      "created_at": "2026-12-08T21:56:32.487945"
+      "created_at": "2026-12-12T03:22:00.054634"
     },
     {
       "snapshot_date": "2026-11-10",
@@ -6943,7 +6943,7 @@
       "model_3_price_q1": 39144,
       "model_3_price_median": 40086,
       "model_3_price_q3": 42357,
-      "created_at": "2026-12-08T21:56:32.487947"
+      "created_at": "2026-12-12T03:22:00.054636"
     },
     {
       "snapshot_date": "2026-11-10",
@@ -6969,7 +6969,7 @@
       "model_3_price_q1": 36668,
       "model_3_price_median": 39839,
       "model_3_price_q3": 45361,
-      "created_at": "2026-12-08T21:56:32.487949"
+      "created_at": "2026-12-12T03:22:00.054638"
     },
     {
       "snapshot_date": "2026-11-11",
@@ -6995,7 +6995,7 @@
       "model_3_price_q1": 38992,
       "model_3_price_median": 39594,
       "model_3_price_q3": 41716,
-      "created_at": "2026-12-08T21:56:32.487951"
+      "created_at": "2026-12-12T03:22:00.054639"
     },
     {
       "snapshot_date": "2026-11-11",
@@ -7021,7 +7021,7 @@
       "model_3_price_q1": 36686,
       "model_3_price_median": 39998,
       "model_3_price_q3": 45437,
-      "created_at": "2026-12-08T21:56:32.487953"
+      "created_at": "2026-12-12T03:22:00.054641"
     },
     {
       "snapshot_date": "2026-11-12",
@@ -7047,7 +7047,7 @@
       "model_3_price_q1": 38992,
       "model_3_price_median": 39594,
       "model_3_price_q3": 41716,
-      "created_at": "2026-12-08T21:56:32.487954"
+      "created_at": "2026-12-12T03:22:00.054642"
     },
     {
       "snapshot_date": "2026-11-12",
@@ -7073,7 +7073,7 @@
       "model_3_price_q1": 37173,
       "model_3_price_median": 40100,
       "model_3_price_q3": 45485,
-      "created_at": "2026-12-08T21:56:32.487956"
+      "created_at": "2026-12-12T03:22:00.054644"
     },
     {
       "snapshot_date": "2026-11-13",
@@ -7099,7 +7099,7 @@
       "model_3_price_q1": 38742,
       "model_3_price_median": 39594,
       "model_3_price_q3": 41716,
-      "created_at": "2026-12-08T21:56:32.487958"
+      "created_at": "2026-12-12T03:22:00.054646"
     },
     {
       "snapshot_date": "2026-11-13",
@@ -7125,7 +7125,7 @@
       "model_3_price_q1": 37173,
       "model_3_price_median": 39990,
       "model_3_price_q3": 45485,
-      "created_at": "2026-12-08T21:56:32.487959"
+      "created_at": "2026-12-12T03:22:00.054648"
     },
     {
       "snapshot_date": "2026-11-14",
@@ -7151,7 +7151,7 @@
       "model_3_price_q1": 38619,
       "model_3_price_median": 39739,
       "model_3_price_q3": 42710,
-      "created_at": "2026-12-08T21:56:32.487961"
+      "created_at": "2026-12-12T03:22:00.054649"
     },
     {
       "snapshot_date": "2026-11-14",
@@ -7177,7 +7177,7 @@
       "model_3_price_q1": 37173,
       "model_3_price_median": 40592,
       "model_3_price_q3": 45993,
-      "created_at": "2026-12-08T21:56:32.487963"
+      "created_at": "2026-12-12T03:22:00.054651"
     },
     {
       "snapshot_date": "2026-11-15",
@@ -7203,7 +7203,7 @@
       "model_3_price_q1": 38619,
       "model_3_price_median": 39739,
       "model_3_price_q3": 42710,
-      "created_at": "2026-12-08T21:56:32.487964"
+      "created_at": "2026-12-12T03:22:00.054652"
     },
     {
       "snapshot_date": "2026-11-15",
@@ -7229,7 +7229,7 @@
       "model_3_price_q1": 36817,
       "model_3_price_median": 40444,
       "model_3_price_q3": 45866,
-      "created_at": "2026-12-08T21:56:32.487966"
+      "created_at": "2026-12-12T03:22:00.054654"
     },
     {
       "snapshot_date": "2026-11-16",
@@ -7255,7 +7255,7 @@
       "model_3_price_q1": 38495,
       "model_3_price_median": 38995,
       "model_3_price_q3": 42950,
-      "created_at": "2026-12-08T21:56:32.487968"
+      "created_at": "2026-12-12T03:22:00.054656"
     },
     {
       "snapshot_date": "2026-11-16",
@@ -7281,7 +7281,7 @@
       "model_3_price_q1": 37173,
       "model_3_price_median": 40489,
       "model_3_price_q3": 45993,
-      "created_at": "2026-12-08T21:56:32.487970"
+      "created_at": "2026-12-12T03:22:00.054658"
     },
     {
       "snapshot_date": "2026-11-17",
@@ -7307,7 +7307,7 @@
       "model_3_price_q1": 38495,
       "model_3_price_median": 38995,
       "model_3_price_q3": 41990,
-      "created_at": "2026-12-08T21:56:32.487971"
+      "created_at": "2026-12-12T03:22:00.054660"
     },
     {
       "snapshot_date": "2026-11-17",
@@ -7333,7 +7333,7 @@
       "model_3_price_q1": 37178,
       "model_3_price_median": 40490,
       "model_3_price_q3": 46748,
-      "created_at": "2026-12-08T21:56:32.487973"
+      "created_at": "2026-12-12T03:22:00.054661"
     },
     {
       "snapshot_date": "2026-11-18",
@@ -7359,7 +7359,7 @@
       "model_3_price_q1": 38495,
       "model_3_price_median": 38990,
       "model_3_price_q3": 40483,
-      "created_at": "2026-12-08T21:56:32.487975"
+      "created_at": "2026-12-12T03:22:00.054663"
     },
     {
       "snapshot_date": "2026-11-18",
@@ -7385,7 +7385,7 @@
       "model_3_price_q1": 37344,
       "model_3_price_median": 42250,
       "model_3_price_q3": 47148,
-      "created_at": "2026-12-08T21:56:32.487976"
+      "created_at": "2026-12-12T03:22:00.054664"
     },
     {
       "snapshot_date": "2026-11-19",
@@ -7411,7 +7411,7 @@
       "model_3_price_q1": 38425,
       "model_3_price_median": 38983,
       "model_3_price_q3": 39744,
-      "created_at": "2026-12-08T21:56:32.487978"
+      "created_at": "2026-12-12T03:22:00.054667"
     },
     {
       "snapshot_date": "2026-11-19",
@@ -7437,7 +7437,7 @@
       "model_3_price_q1": 37320,
       "model_3_price_median": 42799,
       "model_3_price_q3": 46496,
-      "created_at": "2026-12-08T21:56:32.487980"
+      "created_at": "2026-12-12T03:22:00.054668"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -7463,7 +7463,7 @@
       "model_3_price_q1": 38100,
       "model_3_price_median": 38495,
       "model_3_price_q3": 41994,
-      "created_at": "2026-12-08T21:56:32.487981"
+      "created_at": "2026-12-12T03:22:00.054670"
     },
     {
       "snapshot_date": "2026-11-20",
@@ -7489,7 +7489,7 @@
       "model_3_price_q1": 37232,
       "model_3_price_median": 40491,
       "model_3_price_q3": 45992,
-      "created_at": "2026-12-08T21:56:32.487983"
+      "created_at": "2026-12-12T03:22:00.054671"
     },
     {
       "snapshot_date": "2026-11-21",
@@ -7515,7 +7515,7 @@
       "model_3_price_q1": 38016,
       "model_3_price_median": 38495,
       "model_3_price_q3": 42474,
-      "created_at": "2026-12-08T21:56:32.487985"
+      "created_at": "2026-12-12T03:22:00.054673"
     },
     {
       "snapshot_date": "2026-11-21",
@@ -7541,7 +7541,7 @@
       "model_3_price_q1": 37192,
       "model_3_price_median": 40508,
       "model_3_price_q3": 45990,
-      "created_at": "2026-12-08T21:56:32.487986"
+      "created_at": "2026-12-12T03:22:00.054674"
     },
     {
       "snapshot_date": "2026-12-02",
@@ -7567,7 +7567,7 @@
       "model_3_price_q1": 41022,
       "model_3_price_median": 42974,
       "model_3_price_q3": 47146,
-      "created_at": "2026-12-08T21:56:32.487988"
+      "created_at": "2026-12-12T03:22:00.054676"
     },
     {
       "snapshot_date": "2026-12-02",
@@ -7593,7 +7593,7 @@
       "model_3_price_q1": 39080,
       "model_3_price_median": 41491,
       "model_3_price_q3": 45392,
-      "created_at": "2026-12-08T21:56:32.487990"
+      "created_at": "2026-12-12T03:22:00.054678"
     },
     {
       "snapshot_date": "2026-12-03",
@@ -7619,7 +7619,7 @@
       "model_3_price_q1": 41022,
       "model_3_price_median": 42974,
       "model_3_price_q3": 47146,
-      "created_at": "2026-12-08T21:56:32.487991"
+      "created_at": "2026-12-12T03:22:00.054679"
     },
     {
       "snapshot_date": "2026-12-03",
@@ -7645,7 +7645,7 @@
       "model_3_price_q1": 38991,
       "model_3_price_median": 41491,
       "model_3_price_q3": 44794,
-      "created_at": "2026-12-08T21:56:32.487993"
+      "created_at": "2026-12-12T03:22:00.054681"
     },
     {
       "snapshot_date": "2026-12-04",
@@ -7671,7 +7671,7 @@
       "model_3_price_q1": 41022,
       "model_3_price_median": 42974,
       "model_3_price_q3": 46990,
-      "created_at": "2026-12-08T21:56:32.487995"
+      "created_at": "2026-12-12T03:22:00.054683"
     },
     {
       "snapshot_date": "2026-12-04",
@@ -7697,7 +7697,7 @@
       "model_3_price_q1": 39125,
       "model_3_price_median": 41542,
       "model_3_price_q3": 45093,
-      "created_at": "2026-12-08T21:56:32.487996"
+      "created_at": "2026-12-12T03:22:00.054684"
     },
     {
       "snapshot_date": "2026-12-05",
@@ -7723,7 +7723,7 @@
       "model_3_price_q1": 41824,
       "model_3_price_median": 42998,
       "model_3_price_q3": 47494,
-      "created_at": "2026-12-08T21:56:32.487998"
+      "created_at": "2026-12-12T03:22:00.054686"
     },
     {
       "snapshot_date": "2026-12-05",
@@ -7749,7 +7749,7 @@
       "model_3_price_q1": 39170,
       "model_3_price_median": 40998,
       "model_3_price_q3": 44457,
-      "created_at": "2026-12-08T21:56:32.488000"
+      "created_at": "2026-12-12T03:22:00.054688"
     },
     {
       "snapshot_date": "2026-12-07",
@@ -7775,7 +7775,7 @@
       "model_3_price_q1": 41344,
       "model_3_price_median": 42990,
       "model_3_price_q3": 43994,
-      "created_at": "2026-12-08T21:56:32.488002"
+      "created_at": "2026-12-12T03:22:00.054691"
     },
     {
       "snapshot_date": "2026-12-07",
@@ -7801,7 +7801,7 @@
       "model_3_price_q1": 39200,
       "model_3_price_median": 41491,
       "model_3_price_q3": 44457,
-      "created_at": "2026-12-08T21:56:32.488003"
+      "created_at": "2026-12-12T03:22:00.054692"
     },
     {
       "snapshot_date": "2026-12-08",
@@ -7827,13 +7827,13 @@
       "model_3_price_q1": 41667,
       "model_3_price_median": 42994,
       "model_3_price_q3": 44748,
-      "created_at": "2026-12-08T21:56:39.478226"
+      "created_at": "2026-12-12T03:22:00.054694"
     },
     {
       "snapshot_date": "2026-12-08",
       "filter_signature": "b29716fc1be388fd7a8d7ecc821a236c0b4dc0fb811a905afcee17902f8aa5fb",
       "filter_description": "state=NJ,NY,PA | max_miles=40000",
-      "state": "NJ,NY,PA",
+      "state": "NJ",
       "min_price": null,
       "max_price": null,
       "min_miles": null,
@@ -7853,7 +7853,59 @@
       "model_3_price_q1": 39028,
       "model_3_price_median": 41542,
       "model_3_price_q3": 44542,
-      "created_at": "2026-12-08T21:56:39.582818"
+      "created_at": "2026-12-12T03:22:00.054696"
+    },
+    {
+      "snapshot_date": "2026-12-12",
+      "filter_signature": "900fbd00895a38eaff2e08aa2ef3f3c20983a766b617563944a2b423fffc60a8",
+      "filter_description": "state=MA | max_miles=40000",
+      "state": "MA",
+      "min_price": null,
+      "max_price": null,
+      "min_miles": null,
+      "max_miles": 40000,
+      "trim": null,
+      "year_min": null,
+      "year_max": null,
+      "clean_title_values": [],
+      "one_owner_values": [],
+      "model_y_count": 30,
+      "model_3_count": 14,
+      "model_y_price_lowest": 35500,
+      "model_y_price_q1": 38598,
+      "model_y_price_median": 41724,
+      "model_y_price_q3": 45994,
+      "model_3_price_lowest": 33495,
+      "model_3_price_q1": 40694,
+      "model_3_price_median": 42950,
+      "model_3_price_q3": 43994,
+      "created_at": "2026-12-12T03:22:06.981887"
+    },
+    {
+      "snapshot_date": "2026-12-12",
+      "filter_signature": "b29716fc1be388fd7a8d7ecc821a236c0b4dc0fb811a905afcee17902f8aa5fb",
+      "filter_description": "state=NJ,NY,PA | max_miles=40000",
+      "state": "NJ,NY,PA",
+      "min_price": null,
+      "max_price": null,
+      "min_miles": null,
+      "max_miles": 40000,
+      "trim": null,
+      "year_min": null,
+      "year_max": null,
+      "clean_title_values": [],
+      "one_owner_values": [],
+      "model_y_count": 124,
+      "model_3_count": 53,
+      "model_y_price_lowest": 28944,
+      "model_y_price_q1": 37399,
+      "model_y_price_median": 40644,
+      "model_y_price_q3": 46999,
+      "model_3_price_lowest": 33790,
+      "model_3_price_q1": 38047,
+      "model_3_price_median": 41095,
+      "model_3_price_q3": 43799,
+      "created_at": "2026-12-12T03:22:07.067179"
     }
   ]
 }
